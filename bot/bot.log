@@ -1,0 +1,1402 @@
+2026-12-03 00:19:06,618 [INFO] database: База данных инициализирована
+2026-12-03 00:19:06,618 [INFO] __main__: Бот запущен
+2026-12-03 00:19:06,627 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:19:06,627 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:19:06,627 [WARNING] __main__: Редактор не зарегистрирован
+2026-12-03 00:19:06,627 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:19:27,708 [INFO] aiogram.dispatcher: Polling stopped
+2026-12-03 00:19:27,975 [CRITICAL] __main__: Критическая ошибка: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-03 00:22:13,346 [INFO] database: База данных инициализирована
+2026-12-03 00:22:13,346 [INFO] __main__: Бот запущен
+2026-12-03 00:22:13,346 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:22:13,351 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:22:13,355 [WARNING] __main__: Редактор не зарегистрирован
+2026-12-03 00:22:13,355 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:22:34,411 [INFO] aiogram.dispatcher: Polling stopped
+2026-12-03 00:22:34,667 [CRITICAL] __main__: Критическая ошибка: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-03 00:23:35,987 [INFO] database: База данных инициализирована
+2026-12-03 00:23:35,989 [INFO] __main__: Бот запущен
+2026-12-03 00:23:35,989 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:23:35,990 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:23:35,997 [WARNING] __main__: Редактор не зарегистрирован
+2026-12-03 00:23:35,999 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:23:57,041 [INFO] aiogram.dispatcher: Polling stopped
+2026-12-03 00:23:57,295 [CRITICAL] __main__: Критическая ошибка: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-03 00:27:29,897 [INFO] __main__: Используется прокси: http://td-customer-boRon3eje1jh:qgeVJceyv5n8@gqpj689o.pr.thordata.net:9999
+2026-12-03 00:30:24,377 [INFO] __main__: Используется прокси: http://td-customer-boRon3eje1jh:qgeVJceyv5n8@gqpj689o.pr.thordata.net:9999
+2026-12-03 00:30:24,830 [INFO] database: База данных инициализирована
+2026-12-03 00:30:24,830 [INFO] __main__: Бот запущен
+2026-12-03 00:30:24,830 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:30:24,847 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:30:24,849 [WARNING] __main__: Редактор не зарегистрирован
+2026-12-03 00:30:24,849 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:30:30,988 [INFO] aiogram.dispatcher: Run polling for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:30:40,996 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:30:40,997 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:30:55,180 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:30:55,181 [WARNING] aiogram.dispatcher: Sleep for 1.268165 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:31:09,705 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:31:09,705 [WARNING] aiogram.dispatcher: Sleep for 1.573786 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:31:24,675 [INFO] aiogram.dispatcher: Connection established (tryings = 3, bot id = 9180860298)
+2026-12-03 00:31:28,672 [INFO] __main__: Редактор зарегистрирован: 109497563
+2026-12-03 00:31:28,672 [INFO] aiogram.event: Update id=248720506 is handled. Duration 4000 ms by bot id=9180860298
+2026-12-03 00:31:34,660 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:31:34,660 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:31:38,646 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:31:38,646 [WARNING] aiogram.dispatcher: Sleep for 1.426202 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:31:51,683 [INFO] aiogram.dispatcher: Connection established (tryings = 2, bot id = 9180860298)
+2026-12-03 00:31:54,131 [WARNING] parser: RSS ФАС России (новости) (https://fas.gov.ru/rss/news) вернул 404
+2026-12-03 00:31:54,278 [WARNING] parser: RSS Минстрой (https://minstroyrf.gov.ru/rss/news/) вернул 403
+2026-12-03 00:31:54,278 [WARNING] parser: RSS Минфин России (https://minfin.gov.ru/rss/news/) вернул 404
+2026-12-03 00:31:54,278 [WARNING] parser: RSS РБК (https://rssexport.rbc.ru/rbc/news/20/full.rss) вернул 404
+2026-12-03 00:31:54,437 [WARNING] parser: RSS СенатИнформ (https://senatinform.ru/rss/) вернул 403
+2026-12-03 00:31:54,531 [WARNING] parser: RSS Свободная пресса (https://svpressa.ru/rss/) вернул 404
+2026-12-03 00:31:54,543 [ERROR] parser: Ошибка парсинга RSS Региональные комментарии (РК): Cannot connect to host rkrp-rpk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'rkrp-rpk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:31:54,563 [WARNING] parser: RSS Госзаказ (журнал) (https://goszakaz.ru/rss/) вернул 404
+2026-12-03 00:31:54,611 [ERROR] parser: Ошибка парсинга RSS Ставропольская правда: Cannot connect to host stavprav.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:54,611 [ERROR] parser: Ошибка парсинга RSS КрымИнформ: Cannot connect to host kryminform.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:54,734 [WARNING] parser: RSS Газета.Ru (https://www.gazeta.ru/rss/lenta.xml) вернул 404
+2026-12-03 00:31:54,848 [WARNING] parser: RSS Город N (Ростов-на-Дону) (https://gorodn.ru/rss/) вернул 404
+2026-12-03 00:31:54,955 [WARNING] parser: RSS Город на Бире (Биробиджан) (https://gorodnabire.ru/rss/) вернул 404
+2026-12-03 00:31:55,086 [WARNING] parser: RSS Новая Бурятия (Улан-Удэ) (https://newbur.ru/rss/) вернул 403
+2026-12-03 00:31:55,193 [WARNING] parser: RSS Минэкономразвития (https://economy.gov.ru/rss/news/) вернул 404
+2026-12-03 00:31:55,209 [WARNING] parser: RSS РБК Екатеринбург (https://ekb.rbc.ru/rss/) вернул 404
+2026-12-03 00:31:55,211 [ERROR] parser: Ошибка парсинга RSS РБК Тюмень: Cannot connect to host tyumen.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:55,482 [WARNING] parser: RSS Толк (Барнаул) (https://tolknews.ru/rss/) вернул 403
+2026-12-03 00:31:55,543 [ERROR] parser: Ошибка парсинга RSS РБК Владивосток: Cannot connect to host vladivostok.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:56,180 [WARNING] parser: RSS LipetskMedia (https://lipetskmedia.ru/rss/) вернул 404
+2026-12-03 00:31:56,195 [ERROR] parser: Ошибка парсинга RSS РБК Челябинск: Cannot connect to host chelyabinsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:56,242 [WARNING] parser: RSS РБК Красноярск (https://krasnoyarsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:31:56,245 [WARNING] parser: RSS Байкал24 (Иркутск) (https://baikal24.ru/rss/) вернул 404
+2026-12-03 00:31:56,271 [WARNING] parser: RSS РБК Краснодар (https://kuban.rbc.ru/rss/) вернул 404
+2026-12-03 00:31:56,307 [WARNING] parser: RSS Курган и курганцы (https://kikonline.ru/rss/) вернул 404
+2026-12-03 00:31:56,361 [WARNING] parser: RSS Деловой квартал (Новосибирск) (https://nsk.dk.ru/rss/) вернул 404
+2026-12-03 00:31:56,435 [WARNING] parser: RSS Клопс (Калининград) (https://klops.ru/rss/) вернул 404
+2026-12-03 00:31:56,444 [WARNING] parser: RSS ПензаИнформ (https://penzainform.ru/rss/) вернул 404
+2026-12-03 00:31:56,464 [WARNING] parser: RSS Счётная палата (https://ach.gov.ru/rss/news/) вернул 404
+2026-12-03 00:31:56,464 [ERROR] parser: Ошибка парсинга RSS Тверские ведомости: Cannot connect to host tvervedomosti.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:56,534 [WARNING] parser: RSS АрмИнфо (Армения) (https://arminfo.info/rss/) вернул 500
+2026-12-03 00:31:56,565 [WARNING] parser: RSS Порт Амур (Благовещенск) (https://portamur.ru/rss/) вернул 404
+2026-12-03 00:31:56,570 [WARNING] parser: RSS Урал56 (Орск) (https://ural56.ru/rss/) вернул 404
+2026-12-03 00:31:56,570 [WARNING] parser: RSS ForPost (Севастополь) (https://sevastopol.su/rss/) вернул 404
+2026-12-03 00:31:56,574 [WARNING] parser: RSS РБК Пермь (https://perm.rbc.ru/rss/) вернул 404
+2026-12-03 00:31:56,623 [WARNING] parser: RSS РБК Новосибирск (https://nsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:31:56,684 [ERROR] parser: Ошибка парсинга RSS Интерфакс (СНГ): Cannot connect to host www.interfax.by:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:56,813 [WARNING] parser: RSS Волгоградская правда (https://vpravda.ru/rss/) вернул 404
+2026-12-03 00:31:56,841 [WARNING] parser: RSS ИвановоNews (https://ivanovonews.ru/rss/) вернул 404
+2026-12-03 00:31:56,984 [WARNING] parser: RSS СеверПост (Мурманск) (https://severpost.ru/rss/) вернул 404
+2026-12-03 00:31:57,021 [WARNING] parser: RSS Sputnik Армения — Экономика (https://ru.armeniasputnik.am/rss/economy.xml) вернул 404
+2026-12-03 00:31:57,100 [WARNING] parser: RSS Башинформ (https://www.bashinform.ru/rss/) вернул 404
+2026-12-03 00:31:57,612 [ERROR] parser: Ошибка парсинга RSS Transsibinfo (Хабаровск): Cannot connect to host transsibinfo.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:57,678 [WARNING] parser: RSS Портал поставщиков (https://zakupki.gov.ru/epz/main/public/rss.xml) вернул 404
+2026-12-03 00:31:57,681 [WARNING] parser: RSS Реальное время (Казань) (https://realnoevremya.ru/rss/) вернул 404
+2026-12-03 00:31:57,804 [ERROR] parser: Ошибка парсинга RSS РБК Татарстан: Cannot connect to host kazan.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:58,116 [WARNING] parser: RSS Блокнот Ставрополь (https://bloknot-stavropol.ru/rss/) вернул 404
+2026-12-03 00:31:59,078 [WARNING] parser: RSS Петербургский дневник (https://spbdnevnik.ru/rss/) вернул 404
+2026-12-03 00:31:59,177 [WARNING] parser: RSS Блокнот Волгоград (https://bloknot-volgograd.ru/rss/) вернул 403
+2026-12-03 00:31:59,387 [WARNING] parser: RSS Владимирские ведомости (https://vedom.ru/rss/) вернул 404
+2026-12-03 00:31:59,573 [WARNING] parser: RSS Курские известия (https://kursk-izvestia.ru/rss/) вернул 404
+2026-12-03 00:31:59,596 [ERROR] parser: Ошибка парсинга RSS РБК Самара: Cannot connect to host samara.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:59,650 [WARNING] parser: RSS РБК Уфа (https://ufa.rbc.ru/rss/) вернул 404
+2026-12-03 00:31:59,658 [WARNING] parser: RSS Буряад Үнэн (Улан-Удэ) (https://burunen.ru/rss/) вернул 404
+2026-12-03 00:31:59,685 [WARNING] parser: RSS Амурская правда (https://ampravda.ru/rss/) вернул 404
+2026-12-03 00:31:59,745 [ERROR] parser: Ошибка парсинга RSS Луганское информационное агентство: Cannot connect to host lug-info.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lug-info.com'. (_ssl.c:1010)")]
+2026-12-03 00:31:59,785 [ERROR] parser: Ошибка парсинга RSS РБК Томск: Cannot connect to host tomsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:59,864 [WARNING] parser: RSS Правда ПФО (Чебоксары) (https://pravdapfo.ru/rss/) вернул 403
+2026-12-03 00:31:59,880 [ERROR] parser: Ошибка парсинга RSS Деловая газета.Юг: Cannot connect to host delovaya-gazeta-yug.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:31:59,914 [WARNING] parser: RSS Деловой квартал (Екатеринбург) (https://ekb.dk.ru/rss/) вернул 404
+2026-12-03 00:31:59,949 [WARNING] parser: RSS Область45 (Курган) (https://oblast45.ru/rss/) вернул 404
+2026-12-03 00:32:00,039 [WARNING] parser: RSS БК55 (Омск) (https://bk55.ru/rss/) вернул 404
+2026-12-03 00:32:00,311 [WARNING] parser: RSS Астраханские новости (https://astrakhan-news.ru/rss/) вернул 404
+2026-12-03 00:32:00,472 [WARNING] parser: RSS РБК Нижний Новгород (https://nn.rbc.ru/rss/) вернул 404
+2026-12-03 00:32:00,786 [WARNING] parser: RSS ФедералПресс (https://fedpress.ru/rss/all.xml) вернул 404
+2026-12-03 00:32:01,453 [WARNING] parser: RSS АКИpress (Кыргызстан) (https://akipress.org/rss/) вернул 404
+2026-12-03 00:32:01,613 [WARNING] parser: RSS РБК Омск (https://omsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:32:01,668 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:32:01,669 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:32:01,921 [WARNING] parser: RSS Ульяновская правда (https://ulpravda.ru/rss/) вернул 404
+2026-12-03 00:32:01,963 [WARNING] parser: RSS JustMedia (Екатеринбург) (https://justmedia.ru/rss/) вернул 404
+2026-12-03 00:32:02,072 [ERROR] parser: Ошибка парсинга RSS Югополис (Краснодар): Cannot connect to host ugopolis.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,165 [WARNING] parser: RSS Донецкое агентство новостей (https://dan-news.ru/rss/) вернул 404
+2026-12-03 00:32:02,197 [WARNING] parser: RSS Gorod48 (Липецк) (https://gorod48.ru/rss/) вернул 403
+2026-12-03 00:32:02,347 [ERROR] parser: Ошибка парсинга RSS Томский обзор: Cannot connect to host obzor.tomsk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obzor.tomsk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:32:02,353 [ERROR] parser: Ошибка парсинга RSS Вести Томск: Cannot connect to host vestitomsk.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,363 [ERROR] parser: Ошибка парсинга RSS РБК Кемерово: Cannot connect to host kemerovo.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,381 [ERROR] parser: Ошибка парсинга RSS РБК Иркутск: Cannot connect to host irkutsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,515 [WARNING] parser: RSS Комиинформ (https://komiinform.ru/rss/) вернул 404
+2026-12-03 00:32:02,522 [WARNING] parser: RSS Дела (Красноярск) (https://dela.ru/rss/) вернул 403
+2026-12-03 00:32:02,523 [ERROR] parser: Ошибка парсинга RSS Свойкировский (Киров): Cannot connect to host svoykirovsky.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,539 [ERROR] parser: Ошибка парсинга RSS РБК Хабаровск: Cannot connect to host khabarovsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,545 [ERROR] parser: Ошибка парсинга RSS РБК Саратов: Cannot connect to host saratov.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:02,559 [WARNING] parser: RSS Деловой квартал (Челябинск) (https://chel.dk.ru/rss/) вернул 404
+2026-12-03 00:32:02,569 [WARNING] parser: RSS Новый компаньон (Пермь) (https://newsko.ru/rss/) вернул 404
+2026-12-03 00:32:02,695 [WARNING] parser: RSS Деловой Петербург (https://www.dp.ru/rss/) вернул 404
+2026-12-03 00:32:02,744 [WARNING] parser: RSS Алтапресс (Барнаул) (https://altapress.ru/rss/) вернул 404
+2026-12-03 00:32:02,963 [WARNING] parser: RSS Мурманский вестник (https://mvestnik.ru/rss/) вернул 404
+2026-12-03 00:32:03,223 [WARNING] parser: RSS Тамбовская жизнь (https://tamlife.ru/rss/) вернул 404
+2026-12-03 00:32:03,774 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:32:03,776 [WARNING] aiogram.dispatcher: Sleep for 1.101493 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:32:03,869 [WARNING] parser: RSS РБК Ростов (https://rostov.rbc.ru/rss/) вернул 404
+2026-12-03 00:32:04,360 [ERROR] parser: Ошибка парсинга RSS Чукотка (Анадырь): Cannot connect to host chukotka.rf:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:04,478 [WARNING] parser: RSS DonDay (Ростов-на-Дону) (https://donday.ru/rss/) вернул 404
+2026-12-03 00:32:04,603 [WARNING] parser: RSS Фонтанка.ру (https://www.fontanka.ru/fontanka.rss) вернул 404
+2026-12-03 00:32:04,603 [WARNING] parser: RSS Континент Сибирь (https://ksonline.ru/rss/) вернул 403
+2026-12-03 00:32:04,842 [ERROR] parser: Ошибка парсинга RSS Марийская правда: Cannot connect to host mariyskaya-pravda.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:32:05,126 [WARNING] parser: RSS Калужские новости (kp40) (https://kp40.ru/rss/) вернул 404
+2026-12-03 00:32:05,310 [WARNING] parser: RSS 73online (Ульяновск) (https://73online.ru/rss/) вернул 404
+2026-12-03 00:32:05,987 [WARNING] parser: RSS Камчатка-Информ (https://kamchatinfo.com/rss/) вернул 403
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Point.md (Молдова) (https://point.md/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Газета.uz (Узбекистан) (https://www.gazeta.uz/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Херсонское информационное агентство (https://herson-news.ru/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Известия Мордовии (https://izvmor.ru/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Informburo (Казахстан) (https://informburo.kz/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Весьма (Магадан) (https://vesma.today/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Сахалин.Инфо (https://sakhalin.info/rss/)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Бизнес Online (Казань) (https://www.business-gazeta.ru/rss)
+2026-12-03 00:32:09,315 [WARNING] parser: Таймаут RSS: Азия-Плюс (Таджикистан) (https://asiaplustj.info/rss/)
+2026-12-03 00:32:09,331 [INFO] parser: Загружено 537 новостей из RSS
+2026-12-03 00:32:09,901 [INFO] __main__: Проверка дубликатов в Telegram-каналах для 10 новостей...
+2026-12-03 00:32:16,950 [INFO] aiogram.dispatcher: Connection established (tryings = 2, bot id = 9180860298)
+2026-12-03 00:32:26,936 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:32:26,938 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:32:40,358 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:32:40,358 [WARNING] aiogram.dispatcher: Sleep for 1.349624 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:32:55,614 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:32:55,621 [WARNING] aiogram.dispatcher: Sleep for 1.719085 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:33:11,134 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:33:11,134 [WARNING] aiogram.dispatcher: Sleep for 2.348013 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:33:25,814 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:33:25,814 [WARNING] aiogram.dispatcher: Sleep for 3.011575 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:33:48,906 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:33:48,906 [WARNING] aiogram.dispatcher: Sleep for 3.854034 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:34:07,610 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:34:07,610 [WARNING] aiogram.dispatcher: Sleep for 4.937190 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 00:34:22,267 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:34:22,268 [WARNING] aiogram.dispatcher: Sleep for 4.931453 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 00:34:42,102 [INFO] aiogram.dispatcher: Connection established (tryings = 8, bot id = 9180860298)
+2026-12-03 00:34:52,088 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:34:52,103 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:35:01,130 [ERROR] __main__: Ошибка отправки новости 4b18124e3e96d9d6205a69c55c67364e: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:35:12,050 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:35:12,050 [WARNING] aiogram.dispatcher: Sleep for 1.370594 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:35:27,908 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:35:27,908 [WARNING] aiogram.dispatcher: Sleep for 1.900178 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:35:39,392 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:35:39,392 [WARNING] aiogram.dispatcher: Sleep for 2.447890 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:35:53,580 [ERROR] __main__: Ошибка отправки новости 60845789906d7f193741fd2266a02606: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:35:54,290 [ERROR] aiogram.dispatcher: Failed to fetch updates - ConnectionResetError: 
+2026-12-03 00:35:54,290 [WARNING] aiogram.dispatcher: Sleep for 3.147182 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:36:15,131 [ERROR] __main__: Ошибка отправки новости d0ad8e1376f0808983f5d1e7a1705fd1: [Errno 22] Couldn't connect to proxy gqpj689o.pr.thordata.net:9999 [Превышен таймаут семафора]
+2026-12-03 00:36:18,490 [ERROR] aiogram.dispatcher: Failed to fetch updates - ProxyConnectionError: [Errno 22] Couldn't connect to proxy gqpj689o.pr.thordata.net:9999 [Превышен таймаут семафора]
+2026-12-03 00:36:18,490 [WARNING] aiogram.dispatcher: Sleep for 4.038430 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:36:43,579 [ERROR] aiogram.dispatcher: Failed to fetch updates - ProxyConnectionError: [Errno 22] Couldn't connect to proxy gqpj689o.pr.thordata.net:9999 [Превышен таймаут семафора]
+2026-12-03 00:36:43,579 [WARNING] aiogram.dispatcher: Sleep for 4.853987 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 00:37:01,780 [INFO] aiogram.dispatcher: Connection established (tryings = 7, bot id = 9180860298)
+2026-12-03 00:37:11,791 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:37:11,791 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:37:22,272 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:37:22,281 [WARNING] aiogram.dispatcher: Sleep for 1.269530 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:37:36,753 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:37:36,753 [WARNING] aiogram.dispatcher: Sleep for 1.468777 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:37:51,338 [INFO] aiogram.dispatcher: Connection established (tryings = 3, bot id = 9180860298)
+2026-12-03 00:38:01,339 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:38:01,340 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:38:15,053 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:38:15,053 [WARNING] aiogram.dispatcher: Sleep for 1.220933 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:38:28,141 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:38:28,142 [WARNING] aiogram.dispatcher: Sleep for 1.633486 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:38:42,231 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:38:42,232 [WARNING] aiogram.dispatcher: Sleep for 2.263896 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:38:57,404 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:38:57,404 [WARNING] aiogram.dispatcher: Sleep for 2.908753 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:39:12,592 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:39:12,592 [WARNING] aiogram.dispatcher: Sleep for 3.970704 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:39:28,187 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:39:28,187 [WARNING] aiogram.dispatcher: Sleep for 5.066523 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 00:39:46,779 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:39:46,779 [WARNING] aiogram.dispatcher: Sleep for 4.980932 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 00:39:48,568 [ERROR] __main__: Ошибка отправки новости 5e8dee00ffe9fc0bf60e0540616fb1d5: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 102 seconds.
+Original description: Too Many Requests: retry after 102
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:49,760 [ERROR] __main__: Ошибка отправки новости 28a3db2722d71a4f5fab3eec7ca75aff: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 101 seconds.
+Original description: Too Many Requests: retry after 101
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:50,955 [ERROR] __main__: Ошибка отправки новости 4c8ceedd7a1f3a048673b3b4500ab448: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 99 seconds.
+Original description: Too Many Requests: retry after 99
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:52,558 [ERROR] __main__: Ошибка отправки новости 2cbd26c5e8ef290169ffe4f3ec571986: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 98 seconds.
+Original description: Too Many Requests: retry after 98
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:53,844 [ERROR] __main__: Ошибка отправки новости aa569c86502baca7ec4cc5539c53b619: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 97 seconds.
+Original description: Too Many Requests: retry after 97
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:55,044 [ERROR] __main__: Ошибка отправки новости 2f558673cb5f17138eac9b6d3c0a496a: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 95 seconds.
+Original description: Too Many Requests: retry after 95
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:56,281 [ERROR] __main__: Ошибка отправки новости 3286f96d82d320d50404023c2e0d631c: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 94 seconds.
+Original description: Too Many Requests: retry after 94
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:57,526 [ERROR] __main__: Ошибка отправки новости 07599f30d9b831359792f528b0020616: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 93 seconds.
+Original description: Too Many Requests: retry after 93
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:39:58,865 [ERROR] __main__: Ошибка отправки новости 103915ad253b31c4df46ba70bfc0e868: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 92 seconds.
+Original description: Too Many Requests: retry after 92
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:00,090 [ERROR] __main__: Ошибка отправки новости 6b58e45f26b9b43ccf089b8d39643d4c: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 90 seconds.
+Original description: Too Many Requests: retry after 90
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:01,296 [ERROR] __main__: Ошибка отправки новости 3c6b78d0a0d3e3b8bf3f22c011a19ea2: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 89 seconds.
+Original description: Too Many Requests: retry after 89
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:02,525 [ERROR] __main__: Ошибка отправки новости c838db6d3f9efd652ecab79c4bc4167a: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 88 seconds.
+Original description: Too Many Requests: retry after 88
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:03,731 [ERROR] __main__: Ошибка отправки новости a3b65994003ecbcbc30bb637b3a443ce: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 87 seconds.
+Original description: Too Many Requests: retry after 87
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:04,306 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:40:04,320 [WARNING] aiogram.dispatcher: Sleep for 4.961973 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 00:40:05,008 [ERROR] __main__: Ошибка отправки новости c3ebc2e304a2b97d8fef43e8f7a91fa7: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 85 seconds.
+Original description: Too Many Requests: retry after 85
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:06,227 [ERROR] __main__: Ошибка отправки новости 11f742ccdb5e5001c5a35a17828904bc: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 84 seconds.
+Original description: Too Many Requests: retry after 84
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:07,417 [ERROR] __main__: Ошибка отправки новости d00e80ce1eaa83f637c4e785f5b3c6c2: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 83 seconds.
+Original description: Too Many Requests: retry after 83
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:09,102 [ERROR] __main__: Ошибка отправки новости 6c34cf8fa216ed557dbe4879a2f3ab43: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 82 seconds.
+Original description: Too Many Requests: retry after 82
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:13,321 [ERROR] __main__: Ошибка отправки новости efe1db49d78ccff1aeae51bfd9fd9dd4: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 77 seconds.
+Original description: Too Many Requests: retry after 77
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:14,689 [ERROR] __main__: Ошибка отправки новости d2806cd2f3d54ef6ed37c73dc5c9d89f: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 76 seconds.
+Original description: Too Many Requests: retry after 76
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:15,909 [ERROR] __main__: Ошибка отправки новости 36124b90563f20794052d227f661103d: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 74 seconds.
+Original description: Too Many Requests: retry after 74
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:16,994 [ERROR] __main__: Ошибка отправки новости 49f35a93e810458e4cac0e7d7c069c1c: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 73 seconds.
+Original description: Too Many Requests: retry after 73
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:18,088 [ERROR] __main__: Ошибка отправки новости 84f5b4f3f68f8ddf56e81c64106628af: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 72 seconds.
+Original description: Too Many Requests: retry after 72
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:19,104 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:40:19,104 [WARNING] aiogram.dispatcher: Sleep for 4.934991 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 00:40:19,422 [ERROR] __main__: Ошибка отправки новости 8fd0356a38abf5b88fa4b3d73a713c41: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 71 seconds.
+Original description: Too Many Requests: retry after 71
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:20,728 [ERROR] __main__: Ошибка отправки новости bfe8d4fb1dd4c8112fa83a9b388bdcbc: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 70 seconds.
+Original description: Too Many Requests: retry after 70
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:22,392 [ERROR] __main__: Ошибка отправки новости ba4a1db8f02b79d677a84653ab519b15: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 68 seconds.
+Original description: Too Many Requests: retry after 68
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:23,659 [ERROR] __main__: Ошибка отправки новости 0f5b0a1b5713b3c81ad92d89ab614257: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 67 seconds.
+Original description: Too Many Requests: retry after 67
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:27,839 [ERROR] __main__: Ошибка отправки новости 7a0f5617aa0eb18781c0be22fb57a536: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 63 seconds.
+Original description: Too Many Requests: retry after 63
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:29,807 [ERROR] __main__: Ошибка отправки новости ac0db5336ad9cc1cb8780136ec183b73: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 61 seconds.
+Original description: Too Many Requests: retry after 61
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:31,584 [ERROR] __main__: Ошибка отправки новости cff29633f4da67e615945ecebda54684: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 59 seconds.
+Original description: Too Many Requests: retry after 59
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:33,029 [ERROR] __main__: Ошибка отправки новости ccc820d765b44eb076eae3b942dfabb5: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 57 seconds.
+Original description: Too Many Requests: retry after 57
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:33,664 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:40:33,664 [WARNING] aiogram.dispatcher: Sleep for 4.989926 seconds and try again... (tryings = 10, bot id = 9180860298)
+2026-12-03 00:40:34,617 [ERROR] __main__: Ошибка отправки новости cb61b0242edd08fa63cbfbfa189a81e8: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 56 seconds.
+Original description: Too Many Requests: retry after 56
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:36,286 [ERROR] __main__: Ошибка отправки новости c80d80bfe1c65bd815a82cce2b801072: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 54 seconds.
+Original description: Too Many Requests: retry after 54
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:37,783 [ERROR] __main__: Ошибка отправки новости b3032ac2c53c1322908fa78056b53dca: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 53 seconds.
+Original description: Too Many Requests: retry after 53
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:39,466 [ERROR] __main__: Ошибка отправки новости 36dffed37ba0d56e5dc1cd759262ad9f: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 51 seconds.
+Original description: Too Many Requests: retry after 51
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:40,673 [ERROR] __main__: Ошибка отправки новости 15805015005d066b8518c423a3688c24: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 50 seconds.
+Original description: Too Many Requests: retry after 50
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:42,098 [ERROR] __main__: Ошибка отправки новости b7d1cc5a03e6f7057f625204f8822407: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 48 seconds.
+Original description: Too Many Requests: retry after 48
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:43,886 [ERROR] __main__: Ошибка отправки новости ad604ac676408dcfd68cb7d83066a12f: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 46 seconds.
+Original description: Too Many Requests: retry after 46
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:45,661 [ERROR] __main__: Ошибка отправки новости f1a4f801cff50f30d22b45042f217ed4: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 45 seconds.
+Original description: Too Many Requests: retry after 45
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:47,172 [ERROR] __main__: Ошибка отправки новости b984cc7fc8575324738f2c98e65c6a51: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 43 seconds.
+Original description: Too Many Requests: retry after 43
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:48,796 [ERROR] __main__: Ошибка отправки новости c73404b5a3a06fdd67775192451ebe02: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 42 seconds.
+Original description: Too Many Requests: retry after 42
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:50,441 [ERROR] __main__: Ошибка отправки новости bce90f8ad1dcd91b6f44a8437449e20c: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 40 seconds.
+Original description: Too Many Requests: retry after 40
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:51,173 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:40:51,173 [WARNING] aiogram.dispatcher: Sleep for 5.138536 seconds and try again... (tryings = 11, bot id = 9180860298)
+2026-12-03 00:40:52,122 [ERROR] __main__: Ошибка отправки новости 86db83ab6fff26c4cf5e9bde5f976b44: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 38 seconds.
+Original description: Too Many Requests: retry after 38
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:53,778 [ERROR] __main__: Ошибка отправки новости 804fa0e7ecab37bbc77c8097fcb80543: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 37 seconds.
+Original description: Too Many Requests: retry after 37
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:55,127 [ERROR] __main__: Ошибка отправки новости d7d892740154122decd0e633317141f9: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 35 seconds.
+Original description: Too Many Requests: retry after 35
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:40:56,397 [ERROR] __main__: Ошибка отправки новости 31492f4d9c3f96008e1393bd70793772: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 34 seconds.
+Original description: Too Many Requests: retry after 34
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:00,058 [ERROR] __main__: Ошибка отправки новости 473946f81f7d06584758ad771d88d1c3: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 30 seconds.
+Original description: Too Many Requests: retry after 30
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:04,180 [ERROR] __main__: Ошибка отправки новости bea0ab30e9a4f76e570126b9f3b6147d: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 26 seconds.
+Original description: Too Many Requests: retry after 26
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:05,740 [ERROR] __main__: Ошибка отправки новости b13b92ec390be79df44467a7cc782bca: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 25 seconds.
+Original description: Too Many Requests: retry after 25
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:07,485 [ERROR] __main__: Ошибка отправки новости a323e6fd1c7529158bf855faacb8eac5: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 23 seconds.
+Original description: Too Many Requests: retry after 23
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:09,321 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:41:09,322 [WARNING] aiogram.dispatcher: Sleep for 5.005280 seconds and try again... (tryings = 12, bot id = 9180860298)
+2026-12-03 00:41:09,379 [ERROR] __main__: Ошибка отправки новости 48e4c0dd982aad2229d1ac999dbb9f94: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 21 seconds.
+Original description: Too Many Requests: retry after 21
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:11,084 [ERROR] __main__: Ошибка отправки новости c429b97a0cf4fcfae45b9d55ad200399: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 19 seconds.
+Original description: Too Many Requests: retry after 19
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:12,861 [ERROR] __main__: Ошибка отправки новости 0852ce48170fb866d00ee08ebdc7f7d4: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 18 seconds.
+Original description: Too Many Requests: retry after 18
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:14,828 [ERROR] __main__: Ошибка отправки новости 44a1699ed3a0d5d073e7fc3762da1e65: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 16 seconds.
+Original description: Too Many Requests: retry after 16
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:16,354 [ERROR] __main__: Ошибка отправки новости 39b6240ae80ccf7bdfb8b694c60db180: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 14 seconds.
+Original description: Too Many Requests: retry after 14
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:17,865 [ERROR] __main__: Ошибка отправки новости 65690f7e6fc40bdc4e77e026407956d9: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 13 seconds.
+Original description: Too Many Requests: retry after 13
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:19,522 [ERROR] __main__: Ошибка отправки новости 4d150470ccdf127c0d3b8d6ad87d4862: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 11 seconds.
+Original description: Too Many Requests: retry after 11
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:21,035 [ERROR] __main__: Ошибка отправки новости 81a2465f6a31e91114aa02edd4c4e3e7: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 9 seconds.
+Original description: Too Many Requests: retry after 9
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:41:28,534 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:41:28,534 [WARNING] aiogram.dispatcher: Sleep for 5.087919 seconds and try again... (tryings = 13, bot id = 9180860298)
+2026-12-03 00:41:46,323 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:41:46,323 [WARNING] aiogram.dispatcher: Sleep for 4.947090 seconds and try again... (tryings = 14, bot id = 9180860298)
+2026-12-03 00:42:00,810 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:42:00,826 [WARNING] aiogram.dispatcher: Sleep for 5.016267 seconds and try again... (tryings = 15, bot id = 9180860298)
+2026-12-03 00:42:15,782 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:42:15,782 [WARNING] aiogram.dispatcher: Sleep for 4.968427 seconds and try again... (tryings = 16, bot id = 9180860298)
+2026-12-03 00:42:30,255 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:42:30,255 [WARNING] aiogram.dispatcher: Sleep for 4.998498 seconds and try again... (tryings = 17, bot id = 9180860298)
+2026-12-03 00:42:44,956 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:42:44,956 [WARNING] aiogram.dispatcher: Sleep for 4.855377 seconds and try again... (tryings = 18, bot id = 9180860298)
+2026-12-03 00:42:59,575 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:42:59,575 [WARNING] aiogram.dispatcher: Sleep for 4.797528 seconds and try again... (tryings = 19, bot id = 9180860298)
+2026-12-03 00:43:16,069 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:43:16,069 [WARNING] aiogram.dispatcher: Sleep for 4.912695 seconds and try again... (tryings = 20, bot id = 9180860298)
+2026-12-03 00:43:30,851 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:43:30,851 [WARNING] aiogram.dispatcher: Sleep for 4.986467 seconds and try again... (tryings = 21, bot id = 9180860298)
+2026-12-03 00:43:45,397 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:43:45,397 [WARNING] aiogram.dispatcher: Sleep for 5.088497 seconds and try again... (tryings = 22, bot id = 9180860298)
+2026-12-03 00:44:02,620 [INFO] aiogram.dispatcher: Connection established (tryings = 23, bot id = 9180860298)
+2026-12-03 00:44:12,398 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:44:12,398 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:44:27,339 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:44:27,339 [WARNING] aiogram.dispatcher: Sleep for 1.296291 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:44:34,186 [ERROR] __main__: Ошибка отправки новости b2ab02df2624932438728395f67673c1: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 117 seconds.
+Original description: Too Many Requests: retry after 117
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:37,082 [ERROR] __main__: Ошибка отправки новости 040b0007efa0e6191719d272727ebd85: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 114 seconds.
+Original description: Too Many Requests: retry after 114
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:38,285 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:44:38,285 [WARNING] aiogram.dispatcher: Sleep for 1.654196 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:44:38,490 [ERROR] __main__: Ошибка отправки новости dfc3dbc34b5aee8fa6fdc81fe60ed00f: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 113 seconds.
+Original description: Too Many Requests: retry after 113
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:39,924 [ERROR] __main__: Ошибка отправки новости 3733dd57d477f3da77f93ceefa1a5ae7: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 111 seconds.
+Original description: Too Many Requests: retry after 111
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:42,975 [ERROR] __main__: Ошибка отправки новости bb15bbcadc6c605feb16662a57247886: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 108 seconds.
+Original description: Too Many Requests: retry after 108
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:45,746 [ERROR] __main__: Ошибка отправки новости 3b85508b0aa6fc1ffe9e62bd4376cfdb: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 106 seconds.
+Original description: Too Many Requests: retry after 106
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:47,090 [ERROR] __main__: Ошибка отправки новости 3072607e384425a105f87e0a70cd1dc1: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 104 seconds.
+Original description: Too Many Requests: retry after 104
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:49,924 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:44:49,924 [WARNING] aiogram.dispatcher: Sleep for 2.004670 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:44:50,064 [ERROR] __main__: Ошибка отправки новости 54f0620439104e4ecf1fd96d41955595: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 101 seconds.
+Original description: Too Many Requests: retry after 101
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:51,413 [ERROR] __main__: Ошибка отправки новости 618d6057cf4f46ad361f995a38ed219e: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 100 seconds.
+Original description: Too Many Requests: retry after 100
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:52,755 [ERROR] __main__: Ошибка отправки новости 244ea2ead5b36ba91b71ba3bbea29808: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 99 seconds.
+Original description: Too Many Requests: retry after 99
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:54,424 [ERROR] __main__: Ошибка отправки новости de46b2c1a19d54f77dce77241a4ca54c: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 97 seconds.
+Original description: Too Many Requests: retry after 97
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:55,779 [ERROR] __main__: Ошибка отправки новости f9c297d83c5febc81bec62dec69a0097: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 96 seconds.
+Original description: Too Many Requests: retry after 96
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:44:57,398 [ERROR] __main__: Ошибка отправки новости 05153dd3eebf66d34322d3c0695fd625: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 94 seconds.
+Original description: Too Many Requests: retry after 94
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:00,320 [ERROR] __main__: Ошибка отправки новости 7360a7c0c91b6f7593c0c0aa6706d390: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 91 seconds.
+Original description: Too Many Requests: retry after 91
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:02,668 [ERROR] __main__: Ошибка отправки новости 54d0a7f5711dc6cbc7bde9ed4e867b53: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 89 seconds.
+Original description: Too Many Requests: retry after 89
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:04,002 [ERROR] __main__: Ошибка отправки новости 5d6a530c4592f9f7eac080adb2d78ec6: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 87 seconds.
+Original description: Too Many Requests: retry after 87
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:04,255 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:45:04,255 [WARNING] aiogram.dispatcher: Sleep for 2.580644 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:45:05,734 [ERROR] __main__: Ошибка отправки новости 99502d0ac917a6e63826fd0c5d6f7a8c: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 86 seconds.
+Original description: Too Many Requests: retry after 86
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:07,082 [ERROR] __main__: Ошибка отправки новости 61b2548561ac76147ae73a1b876c79f2: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 84 seconds.
+Original description: Too Many Requests: retry after 84
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:08,426 [ERROR] __main__: Ошибка отправки новости a27ec0626f146be0bdd63268313456d9: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 83 seconds.
+Original description: Too Many Requests: retry after 83
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:09,799 [ERROR] __main__: Ошибка отправки новости fb7b3989fd51d8ae3d70a6e57ce7ea06: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 82 seconds.
+Original description: Too Many Requests: retry after 82
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:12,547 [ERROR] __main__: Ошибка отправки новости 04a0559e51d40f80a8b1e02cdfdd3fcf: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 79 seconds.
+Original description: Too Many Requests: retry after 79
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:13,910 [ERROR] __main__: Ошибка отправки новости ceeb01b799bceb2f4569c65f7da195b7: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 77 seconds.
+Original description: Too Many Requests: retry after 77
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:15,320 [ERROR] __main__: Ошибка отправки новости 1a8f15f31b77eae39a777ea4b3504d08: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 76 seconds.
+Original description: Too Many Requests: retry after 76
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:16,668 [ERROR] __main__: Ошибка отправки новости 5781670123d0f60e114d972f03e72345: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 75 seconds.
+Original description: Too Many Requests: retry after 75
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:18,014 [ERROR] __main__: Ошибка отправки новости 6d0cf9de0842712551d7f1aa9bde24ca: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 73 seconds.
+Original description: Too Many Requests: retry after 73
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:19,762 [ERROR] __main__: Ошибка отправки новости 3c048daa378c4c998b892d0e2ce74c62: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 72 seconds.
+Original description: Too Many Requests: retry after 72
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:19,876 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:45:19,877 [WARNING] aiogram.dispatcher: Sleep for 3.537117 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:45:21,123 [ERROR] __main__: Ошибка отправки новости 3677b85f916d626f2a4c8459538abddf: Telegram server says - Flood control exceeded on method 'SendMessage' in chat 109497563. Retry in 70 seconds.
+Original description: Too Many Requests: retry after 70
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-12-03 00:45:21,633 [INFO] __main__: Отправлено редактору 409 новостей
+2026-12-03 00:45:21,633 [INFO] aiogram.event: Update id=248720507 is handled. Duration 809953 ms by bot id=9180860298
+2026-12-03 00:45:24,855 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:45:25,013 [WARNING] parser: RSS Минстрой (https://minstroyrf.gov.ru/rss/news/) вернул 403
+2026-12-03 00:45:25,060 [WARNING] parser: RSS Свободная пресса (https://svpressa.ru/rss/) вернул 404
+2026-12-03 00:45:25,063 [WARNING] parser: RSS СенатИнформ (https://senatinform.ru/rss/) вернул 403
+2026-12-03 00:45:25,078 [WARNING] parser: RSS ФАС России (новости) (https://fas.gov.ru/rss/news) вернул 404
+2026-12-03 00:45:25,091 [WARNING] parser: RSS Госзаказ (журнал) (https://goszakaz.ru/rss/) вернул 404
+2026-12-03 00:45:25,187 [WARNING] parser: RSS РБК (https://rssexport.rbc.ru/rbc/news/20/full.rss) вернул 404
+2026-12-03 00:45:25,281 [WARNING] parser: RSS Счётная палата (https://ach.gov.ru/rss/news/) вернул 404
+2026-12-03 00:45:25,281 [WARNING] parser: RSS Минфин России (https://minfin.gov.ru/rss/news/) вернул 404
+2026-12-03 00:45:25,552 [WARNING] parser: RSS Минэкономразвития (https://economy.gov.ru/rss/news/) вернул 404
+2026-12-03 00:45:25,572 [WARNING] parser: RSS Курган и курганцы (https://kikonline.ru/rss/) вернул 404
+2026-12-03 00:45:25,646 [WARNING] parser: RSS Курские известия (https://kursk-izvestia.ru/rss/) вернул 404
+2026-12-03 00:45:25,654 [WARNING] parser: RSS Толк (Барнаул) (https://tolknews.ru/rss/) вернул 403
+2026-12-03 00:45:25,678 [ERROR] parser: Ошибка парсинга RSS РБК Тюмень: Cannot connect to host tyumen.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:25,678 [ERROR] parser: Ошибка парсинга RSS РБК Иркутск: Cannot connect to host irkutsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:25,678 [ERROR] parser: Ошибка парсинга RSS Интерфакс (СНГ): Cannot connect to host www.interfax.by:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:25,692 [WARNING] parser: RSS Портал поставщиков (https://zakupki.gov.ru/epz/main/public/rss.xml) вернул 404
+2026-12-03 00:45:25,692 [WARNING] parser: RSS Газета.Ru (https://www.gazeta.ru/rss/lenta.xml) вернул 404
+2026-12-03 00:45:25,707 [WARNING] parser: RSS РБК Краснодар (https://kuban.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:25,754 [ERROR] parser: Ошибка парсинга RSS РБК Саратов: Cannot connect to host saratov.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:25,817 [WARNING] parser: RSS Донецкое агентство новостей (https://dan-news.ru/rss/) вернул 404
+2026-12-03 00:45:25,817 [ERROR] parser: Ошибка парсинга RSS Ставропольская правда: Cannot connect to host stavprav.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:25,849 [WARNING] parser: RSS Мурманский вестник (https://mvestnik.ru/rss/) вернул 404
+2026-12-03 00:45:26,177 [WARNING] parser: RSS РБК Омск (https://omsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:26,214 [WARNING] parser: RSS АКИpress (Кыргызстан) (https://akipress.org/rss/) вернул 404
+2026-12-03 00:45:26,295 [WARNING] parser: RSS РБК Пермь (https://perm.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:26,420 [ERROR] parser: Ошибка парсинга RSS РБК Челябинск: Cannot connect to host chelyabinsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:26,473 [WARNING] parser: RSS Буряад Үнэн (Улан-Удэ) (https://burunen.ru/rss/) вернул 404
+2026-12-03 00:45:26,485 [WARNING] parser: RSS LipetskMedia (https://lipetskmedia.ru/rss/) вернул 404
+2026-12-03 00:45:26,485 [ERROR] parser: Ошибка парсинга RSS Тверские ведомости: Cannot connect to host tvervedomosti.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:26,610 [WARNING] parser: RSS Деловой Петербург (https://www.dp.ru/rss/) вернул 404
+2026-12-03 00:45:26,660 [WARNING] parser: RSS Башинформ (https://www.bashinform.ru/rss/) вернул 404
+2026-12-03 00:45:26,691 [WARNING] parser: RSS Правда ПФО (Чебоксары) (https://pravdapfo.ru/rss/) вернул 403
+2026-12-03 00:45:26,694 [WARNING] parser: RSS Клопс (Калининград) (https://klops.ru/rss/) вернул 404
+2026-12-03 00:45:27,132 [WARNING] parser: RSS БК55 (Омск) (https://bk55.ru/rss/) вернул 404
+2026-12-03 00:45:27,149 [ERROR] parser: Ошибка парсинга RSS Transsibinfo (Хабаровск): Cannot connect to host transsibinfo.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:27,197 [WARNING] parser: RSS ФедералПресс (https://fedpress.ru/rss/all.xml) вернул 404
+2026-12-03 00:45:27,290 [ERROR] parser: Ошибка парсинга RSS Чукотка (Анадырь): Cannot connect to host chukotka.rf:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:27,337 [ERROR] parser: Ошибка парсинга RSS РБК Самара: Cannot connect to host samara.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:27,357 [WARNING] parser: RSS Владимирские ведомости (https://vedom.ru/rss/) вернул 404
+2026-12-03 00:45:27,357 [ERROR] parser: Ошибка парсинга RSS Вести Томск: Cannot connect to host vestitomsk.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:27,357 [WARNING] parser: RSS Sputnik Армения — Экономика (https://ru.armeniasputnik.am/rss/economy.xml) вернул 404
+2026-12-03 00:45:27,432 [ERROR] parser: Ошибка парсинга RSS РБК Татарстан: Cannot connect to host kazan.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:27,432 [ERROR] parser: Ошибка парсинга RSS РБК Хабаровск: Cannot connect to host khabarovsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:27,432 [WARNING] parser: RSS Деловой квартал (Челябинск) (https://chel.dk.ru/rss/) вернул 404
+2026-12-03 00:45:27,448 [WARNING] parser: RSS Блокнот Волгоград (https://bloknot-volgograd.ru/rss/) вернул 403
+2026-12-03 00:45:27,528 [WARNING] parser: RSS Комиинформ (https://komiinform.ru/rss/) вернул 404
+2026-12-03 00:45:27,781 [WARNING] parser: RSS Деловой квартал (Новосибирск) (https://nsk.dk.ru/rss/) вернул 404
+2026-12-03 00:45:28,113 [ERROR] parser: Ошибка парсинга RSS Томский обзор: Cannot connect to host obzor.tomsk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obzor.tomsk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:45:28,431 [WARNING] parser: RSS Ульяновская правда (https://ulpravda.ru/rss/) вернул 404
+2026-12-03 00:45:28,621 [WARNING] parser: RSS ПензаИнформ (https://penzainform.ru/rss/) вернул 404
+2026-12-03 00:45:28,652 [WARNING] parser: RSS РБК Красноярск (https://krasnoyarsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:28,652 [WARNING] parser: RSS Новая Бурятия (Улан-Удэ) (https://newbur.ru/rss/) вернул 403
+2026-12-03 00:45:28,667 [WARNING] parser: RSS Астраханские новости (https://astrakhan-news.ru/rss/) вернул 404
+2026-12-03 00:45:28,673 [WARNING] parser: RSS Реальное время (Казань) (https://realnoevremya.ru/rss/) вернул 404
+2026-12-03 00:45:28,698 [WARNING] parser: RSS Петербургский дневник (https://spbdnevnik.ru/rss/) вернул 404
+2026-12-03 00:45:28,707 [ERROR] parser: Ошибка парсинга RSS Свойкировский (Киров): Cannot connect to host svoykirovsky.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:28,716 [WARNING] parser: RSS DonDay (Ростов-на-Дону) (https://donday.ru/rss/) вернул 404
+2026-12-03 00:45:28,748 [WARNING] parser: RSS РБК Екатеринбург (https://ekb.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:28,796 [ERROR] parser: Ошибка парсинга RSS Региональные комментарии (РК): Cannot connect to host rkrp-rpk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'rkrp-rpk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:45:28,796 [WARNING] parser: RSS Gorod48 (Липецк) (https://gorod48.ru/rss/) вернул 403
+2026-12-03 00:45:28,809 [WARNING] parser: RSS Новый компаньон (Пермь) (https://newsko.ru/rss/) вернул 404
+2026-12-03 00:45:28,809 [WARNING] parser: RSS ForPost (Севастополь) (https://sevastopol.su/rss/) вернул 404
+2026-12-03 00:45:28,840 [WARNING] parser: RSS Тамбовская жизнь (https://tamlife.ru/rss/) вернул 404
+2026-12-03 00:45:28,840 [ERROR] parser: Ошибка парсинга RSS Деловая газета.Юг: Cannot connect to host delovaya-gazeta-yug.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:28,841 [ERROR] parser: Ошибка парсинга RSS РБК Кемерово: Cannot connect to host kemerovo.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:28,865 [WARNING] parser: RSS Алтапресс (Барнаул) (https://altapress.ru/rss/) вернул 404
+2026-12-03 00:45:28,915 [ERROR] parser: Ошибка парсинга RSS Луганское информационное агентство: Cannot connect to host lug-info.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lug-info.com'. (_ssl.c:1010)")]
+2026-12-03 00:45:28,928 [WARNING] parser: RSS Фонтанка.ру (https://www.fontanka.ru/fontanka.rss) вернул 404
+2026-12-03 00:45:29,157 [WARNING] parser: RSS Континент Сибирь (https://ksonline.ru/rss/) вернул 403
+2026-12-03 00:45:29,179 [WARNING] parser: RSS Амурская правда (https://ampravda.ru/rss/) вернул 404
+2026-12-03 00:45:29,216 [WARNING] parser: RSS РБК Уфа (https://ufa.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:29,284 [WARNING] parser: RSS Дела (Красноярск) (https://dela.ru/rss/) вернул 403
+2026-12-03 00:45:29,301 [WARNING] parser: RSS СеверПост (Мурманск) (https://severpost.ru/rss/) вернул 404
+2026-12-03 00:45:29,305 [ERROR] parser: Ошибка парсинга RSS Марийская правда: Cannot connect to host mariyskaya-pravda.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:29,839 [WARNING] parser: RSS ИвановоNews (https://ivanovonews.ru/rss/) вернул 404
+2026-12-03 00:45:30,172 [WARNING] parser: RSS Область45 (Курган) (https://oblast45.ru/rss/) вернул 404
+2026-12-03 00:45:30,219 [ERROR] parser: Ошибка парсинга RSS Югополис (Краснодар): Cannot connect to host ugopolis.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:30,268 [WARNING] parser: RSS Байкал24 (Иркутск) (https://baikal24.ru/rss/) вернул 404
+2026-12-03 00:45:30,289 [WARNING] parser: RSS РБК Ростов (https://rostov.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:30,360 [WARNING] parser: RSS АрмИнфо (Армения) (https://arminfo.info/rss/) вернул 500
+2026-12-03 00:45:30,383 [ERROR] parser: Ошибка парсинга RSS КрымИнформ: Cannot connect to host kryminform.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:30,411 [ERROR] parser: Ошибка парсинга RSS РБК Владивосток: Cannot connect to host vladivostok.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:30,638 [WARNING] parser: RSS Порт Амур (Благовещенск) (https://portamur.ru/rss/) вернул 404
+2026-12-03 00:45:30,640 [WARNING] parser: RSS JustMedia (Екатеринбург) (https://justmedia.ru/rss/) вернул 404
+2026-12-03 00:45:30,640 [ERROR] parser: Ошибка парсинга RSS РБК Томск: Cannot connect to host tomsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:45:31,119 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:45:31,119 [WARNING] aiogram.dispatcher: Sleep for 4.633583 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 00:45:31,183 [WARNING] parser: RSS Блокнот Ставрополь (https://bloknot-stavropol.ru/rss/) вернул 404
+2026-12-03 00:45:31,722 [WARNING] parser: RSS Город N (Ростов-на-Дону) (https://gorodn.ru/rss/) вернул 404
+2026-12-03 00:45:31,963 [WARNING] parser: RSS Калужские новости (kp40) (https://kp40.ru/rss/) вернул 404
+2026-12-03 00:45:32,501 [WARNING] parser: RSS Камчатка-Информ (https://kamchatinfo.com/rss/) вернул 403
+2026-12-03 00:45:32,795 [WARNING] parser: RSS РБК Новосибирск (https://nsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:34,616 [WARNING] parser: RSS РБК Нижний Новгород (https://nn.rbc.ru/rss/) вернул 404
+2026-12-03 00:45:34,757 [WARNING] parser: RSS Город на Бире (Биробиджан) (https://gorodnabire.ru/rss/) вернул 404
+2026-12-03 00:45:34,775 [WARNING] parser: RSS 73online (Ульяновск) (https://73online.ru/rss/) вернул 404
+2026-12-03 00:45:36,705 [WARNING] parser: RSS Волгоградская правда (https://vpravda.ru/rss/) вернул 404
+2026-12-03 00:45:37,138 [WARNING] parser: RSS Урал56 (Орск) (https://ural56.ru/rss/) вернул 404
+2026-12-03 00:45:40,038 [WARNING] parser: RSS Деловой квартал (Екатеринбург) (https://ekb.dk.ru/rss/) вернул 404
+2026-12-03 00:45:40,331 [WARNING] parser: Таймаут RSS: Газета.uz (Узбекистан) (https://www.gazeta.uz/rss/)
+2026-12-03 00:45:40,331 [WARNING] parser: Таймаут RSS: Азия-Плюс (Таджикистан) (https://asiaplustj.info/rss/)
+2026-12-03 00:45:40,332 [WARNING] parser: Таймаут RSS: Херсонское информационное агентство (https://herson-news.ru/rss/)
+2026-12-03 00:45:40,332 [WARNING] parser: Таймаут RSS: Весьма (Магадан) (https://vesma.today/rss/)
+2026-12-03 00:45:40,332 [WARNING] parser: Таймаут RSS: Informburo (Казахстан) (https://informburo.kz/rss/)
+2026-12-03 00:45:40,333 [WARNING] parser: Таймаут RSS: Известия Мордовии (https://izvmor.ru/rss/)
+2026-12-03 00:45:40,333 [WARNING] parser: Таймаут RSS: Point.md (Молдова) (https://point.md/rss/)
+2026-12-03 00:45:40,333 [WARNING] parser: Таймаут RSS: Бизнес Online (Казань) (https://www.business-gazeta.ru/rss)
+2026-12-03 00:45:40,334 [WARNING] parser: Таймаут RSS: Сахалин.Инфо (https://sakhalin.info/rss/)
+2026-12-03 00:45:40,347 [INFO] parser: Загружено 537 новостей из RSS
+2026-12-03 00:45:41,021 [INFO] __main__: Проверка дубликатов в Telegram-каналах для 10 новостей...
+2026-12-03 00:45:49,243 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:45:49,256 [WARNING] aiogram.dispatcher: Sleep for 4.928305 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 00:46:06,851 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:46:06,851 [WARNING] aiogram.dispatcher: Sleep for 4.916964 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 00:46:25,609 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:46:25,609 [WARNING] aiogram.dispatcher: Sleep for 5.159062 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 00:46:36,420 [INFO] aiogram.dispatcher: Polling stopped
+2026-12-03 00:46:36,675 [INFO] aiogram.dispatcher: Polling stopped for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:46:36,675 [INFO] __main__: Бот остановлен
+2026-12-03 00:46:44,117 [INFO] __main__: Используется прокси: http://td-customer-boRon3eje1jh:qgeVJceyv5n8@gqpj689o.pr.thordata.net:9999
+2026-12-03 00:46:44,347 [INFO] database: База данных инициализирована
+2026-12-03 00:46:44,347 [INFO] __main__: Бот запущен
+2026-12-03 00:46:44,347 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:46:44,353 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:46:44,465 [WARNING] parser: RSS СенатИнформ (https://senatinform.ru/rss/) вернул 403
+2026-12-03 00:46:44,484 [WARNING] parser: RSS Свободная пресса (https://svpressa.ru/rss/) вернул 404
+2026-12-03 00:46:44,500 [WARNING] parser: RSS Минстрой (https://minstroyrf.gov.ru/rss/news/) вернул 403
+2026-12-03 00:46:44,500 [WARNING] parser: RSS РБК (https://rssexport.rbc.ru/rbc/news/20/full.rss) вернул 404
+2026-12-03 00:46:44,580 [WARNING] parser: RSS ФАС России (новости) (https://fas.gov.ru/rss/news) вернул 404
+2026-12-03 00:46:44,580 [WARNING] parser: RSS Госзаказ (журнал) (https://goszakaz.ru/rss/) вернул 404
+2026-12-03 00:46:44,600 [WARNING] parser: RSS Счётная палата (https://ach.gov.ru/rss/news/) вернул 404
+2026-12-03 00:46:44,617 [WARNING] parser: RSS Минфин России (https://minfin.gov.ru/rss/news/) вернул 404
+2026-12-03 00:46:44,769 [WARNING] parser: RSS Город на Бире (Биробиджан) (https://gorodnabire.ru/rss/) вернул 404
+2026-12-03 00:46:44,785 [ERROR] parser: Ошибка парсинга RSS РБК Саратов: Cannot connect to host saratov.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:44,820 [WARNING] parser: RSS Газета.Ru (https://www.gazeta.ru/rss/lenta.xml) вернул 404
+2026-12-03 00:46:45,033 [WARNING] parser: RSS Владимирские ведомости (https://vedom.ru/rss/) вернул 404
+2026-12-03 00:46:45,044 [WARNING] parser: RSS Минэкономразвития (https://economy.gov.ru/rss/news/) вернул 404
+2026-12-03 00:46:45,044 [WARNING] parser: RSS Gorod48 (Липецк) (https://gorod48.ru/rss/) вернул 403
+2026-12-03 00:46:45,060 [WARNING] parser: RSS Деловой Петербург (https://www.dp.ru/rss/) вернул 404
+2026-12-03 00:46:45,104 [ERROR] parser: Ошибка парсинга RSS Ставропольская правда: Cannot connect to host stavprav.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:45,323 [WARNING] parser: RSS РБК Новосибирск (https://nsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:45,334 [WARNING] parser: RSS Порт Амур (Благовещенск) (https://portamur.ru/rss/) вернул 404
+2026-12-03 00:46:45,349 [WARNING] parser: RSS ForPost (Севастополь) (https://sevastopol.su/rss/) вернул 404
+2026-12-03 00:46:45,448 [WARNING] parser: RSS Континент Сибирь (https://ksonline.ru/rss/) вернул 403
+2026-12-03 00:46:45,494 [WARNING] parser: RSS АрмИнфо (Армения) (https://arminfo.info/rss/) вернул 500
+2026-12-03 00:46:45,494 [WARNING] parser: RSS Тамбовская жизнь (https://tamlife.ru/rss/) вернул 404
+2026-12-03 00:46:45,498 [WARNING] parser: RSS Блокнот Волгоград (https://bloknot-volgograd.ru/rss/) вернул 403
+2026-12-03 00:46:45,502 [WARNING] parser: RSS Урал56 (Орск) (https://ural56.ru/rss/) вернул 404
+2026-12-03 00:46:45,625 [WARNING] parser: RSS Комиинформ (https://komiinform.ru/rss/) вернул 404
+2026-12-03 00:46:45,657 [WARNING] parser: RSS Башинформ (https://www.bashinform.ru/rss/) вернул 404
+2026-12-03 00:46:45,682 [ERROR] parser: Ошибка парсинга RSS РБК Самара: Cannot connect to host samara.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:45,682 [ERROR] parser: Ошибка парсинга RSS РБК Татарстан: Cannot connect to host kazan.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:45,719 [WARNING] parser: RSS СеверПост (Мурманск) (https://severpost.ru/rss/) вернул 404
+2026-12-03 00:46:45,719 [WARNING] parser: RSS Петербургский дневник (https://spbdnevnik.ru/rss/) вернул 404
+2026-12-03 00:46:45,743 [WARNING] parser: RSS Курские известия (https://kursk-izvestia.ru/rss/) вернул 404
+2026-12-03 00:46:45,743 [WARNING] parser: RSS Ульяновская правда (https://ulpravda.ru/rss/) вернул 404
+2026-12-03 00:46:45,756 [WARNING] parser: RSS РБК Пермь (https://perm.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:45,758 [WARNING] parser: RSS Новая Бурятия (Улан-Удэ) (https://newbur.ru/rss/) вернул 403
+2026-12-03 00:46:45,767 [WARNING] parser: RSS Байкал24 (Иркутск) (https://baikal24.ru/rss/) вернул 404
+2026-12-03 00:46:45,781 [ERROR] parser: Ошибка парсинга RSS РБК Кемерово: Cannot connect to host kemerovo.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:45,817 [WARNING] parser: RSS Реальное время (Казань) (https://realnoevremya.ru/rss/) вернул 404
+2026-12-03 00:46:46,101 [ERROR] parser: Ошибка парсинга RSS Томский обзор: Cannot connect to host obzor.tomsk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obzor.tomsk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:46:46,215 [WARNING] parser: RSS Амурская правда (https://ampravda.ru/rss/) вернул 404
+2026-12-03 00:46:46,315 [ERROR] parser: Ошибка парсинга RSS РБК Челябинск: Cannot connect to host chelyabinsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:46,415 [WARNING] parser: RSS Новый компаньон (Пермь) (https://newsko.ru/rss/) вернул 404
+2026-12-03 00:46:46,425 [ERROR] parser: Ошибка парсинга RSS Югополис (Краснодар): Cannot connect to host ugopolis.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:46,547 [WARNING] parser: RSS Блокнот Ставрополь (https://bloknot-stavropol.ru/rss/) вернул 404
+2026-12-03 00:46:46,616 [WARNING] parser: RSS Портал поставщиков (https://zakupki.gov.ru/epz/main/public/rss.xml) вернул 404
+2026-12-03 00:46:46,627 [ERROR] parser: Ошибка парсинга RSS Луганское информационное агентство: Cannot connect to host lug-info.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lug-info.com'. (_ssl.c:1010)")]
+2026-12-03 00:46:46,963 [INFO] aiogram.dispatcher: Run polling for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:46:46,979 [WARNING] parser: RSS Алтапресс (Барнаул) (https://altapress.ru/rss/) вернул 404
+2026-12-03 00:46:47,032 [WARNING] parser: RSS РБК Нижний Новгород (https://nn.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:47,042 [WARNING] parser: RSS РБК Краснодар (https://kuban.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:47,060 [WARNING] parser: RSS РБК Омск (https://omsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:47,060 [WARNING] parser: RSS Донецкое агентство новостей (https://dan-news.ru/rss/) вернул 404
+2026-12-03 00:46:47,091 [ERROR] parser: Ошибка парсинга RSS Transsibinfo (Хабаровск): Cannot connect to host transsibinfo.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,114 [ERROR] parser: Ошибка парсинга RSS РБК Хабаровск: Cannot connect to host khabarovsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,279 [WARNING] parser: RSS РБК Красноярск (https://krasnoyarsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:47,329 [WARNING] parser: RSS Город N (Ростов-на-Дону) (https://gorodn.ru/rss/) вернул 404
+2026-12-03 00:46:47,344 [WARNING] parser: RSS Деловой квартал (Челябинск) (https://chel.dk.ru/rss/) вернул 404
+2026-12-03 00:46:47,344 [WARNING] parser: RSS JustMedia (Екатеринбург) (https://justmedia.ru/rss/) вернул 404
+2026-12-03 00:46:47,360 [ERROR] parser: Ошибка парсинга RSS КрымИнформ: Cannot connect to host kryminform.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,360 [ERROR] parser: Ошибка парсинга RSS Тверские ведомости: Cannot connect to host tvervedomosti.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,360 [ERROR] parser: Ошибка парсинга RSS Вести Томск: Cannot connect to host vestitomsk.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,392 [ERROR] parser: Ошибка парсинга RSS Деловая газета.Юг: Cannot connect to host delovaya-gazeta-yug.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,423 [WARNING] parser: RSS Мурманский вестник (https://mvestnik.ru/rss/) вернул 404
+2026-12-03 00:46:47,501 [WARNING] parser: RSS Фонтанка.ру (https://www.fontanka.ru/fontanka.rss) вернул 404
+2026-12-03 00:46:47,514 [ERROR] parser: Ошибка парсинга RSS РБК Томск: Cannot connect to host tomsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,516 [WARNING] parser: RSS БК55 (Омск) (https://bk55.ru/rss/) вернул 404
+2026-12-03 00:46:47,534 [ERROR] parser: Ошибка парсинга RSS Свойкировский (Киров): Cannot connect to host svoykirovsky.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,564 [WARNING] parser: RSS Sputnik Армения — Экономика (https://ru.armeniasputnik.am/rss/economy.xml) вернул 404
+2026-12-03 00:46:47,645 [ERROR] parser: Ошибка парсинга RSS РБК Тюмень: Cannot connect to host tyumen.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,716 [WARNING] parser: RSS ИвановоNews (https://ivanovonews.ru/rss/) вернул 404
+2026-12-03 00:46:47,724 [WARNING] parser: RSS Правда ПФО (Чебоксары) (https://pravdapfo.ru/rss/) вернул 403
+2026-12-03 00:46:47,773 [ERROR] parser: Ошибка парсинга RSS РБК Владивосток: Cannot connect to host vladivostok.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:47,844 [ERROR] parser: Ошибка парсинга RSS Региональные комментарии (РК): Cannot connect to host rkrp-rpk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'rkrp-rpk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:46:47,852 [WARNING] parser: RSS Дела (Красноярск) (https://dela.ru/rss/) вернул 403
+2026-12-03 00:46:47,852 [WARNING] parser: RSS РБК Екатеринбург (https://ekb.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:47,929 [ERROR] parser: Ошибка парсинга RSS Интерфакс (СНГ): Cannot connect to host www.interfax.by:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:48,036 [WARNING] parser: RSS 73online (Ульяновск) (https://73online.ru/rss/) вернул 404
+2026-12-03 00:46:48,119 [WARNING] parser: RSS Деловой квартал (Екатеринбург) (https://ekb.dk.ru/rss/) вернул 404
+2026-12-03 00:46:48,136 [WARNING] parser: RSS Калужские новости (kp40) (https://kp40.ru/rss/) вернул 404
+2026-12-03 00:46:48,217 [WARNING] parser: RSS АКИpress (Кыргызстан) (https://akipress.org/rss/) вернул 404
+2026-12-03 00:46:48,217 [ERROR] parser: Ошибка парсинга RSS РБК Иркутск: Cannot connect to host irkutsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:48,248 [WARNING] parser: RSS Толк (Барнаул) (https://tolknews.ru/rss/) вернул 403
+2026-12-03 00:46:48,265 [WARNING] parser: RSS Волгоградская правда (https://vpravda.ru/rss/) вернул 404
+2026-12-03 00:46:48,317 [WARNING] parser: RSS ПензаИнформ (https://penzainform.ru/rss/) вернул 404
+2026-12-03 00:46:48,326 [WARNING] parser: RSS Астраханские новости (https://astrakhan-news.ru/rss/) вернул 404
+2026-12-03 00:46:48,437 [WARNING] parser: RSS ФедералПресс (https://fedpress.ru/rss/all.xml) вернул 404
+2026-12-03 00:46:48,618 [WARNING] parser: RSS РБК Ростов (https://rostov.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:48,690 [ERROR] parser: Ошибка парсинга RSS Чукотка (Анадырь): Cannot connect to host chukotka.rf:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:48,704 [WARNING] parser: RSS Клопс (Калининград) (https://klops.ru/rss/) вернул 404
+2026-12-03 00:46:48,727 [WARNING] parser: RSS Камчатка-Информ (https://kamchatinfo.com/rss/) вернул 403
+2026-12-03 00:46:48,941 [WARNING] parser: RSS Курган и курганцы (https://kikonline.ru/rss/) вернул 404
+2026-12-03 00:46:49,068 [ERROR] parser: Ошибка парсинга RSS Марийская правда: Cannot connect to host mariyskaya-pravda.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:46:49,340 [WARNING] parser: RSS LipetskMedia (https://lipetskmedia.ru/rss/) вернул 404
+2026-12-03 00:46:49,480 [WARNING] parser: RSS DonDay (Ростов-на-Дону) (https://donday.ru/rss/) вернул 404
+2026-12-03 00:46:49,522 [WARNING] parser: RSS Деловой квартал (Новосибирск) (https://nsk.dk.ru/rss/) вернул 404
+2026-12-03 00:46:49,550 [WARNING] parser: RSS РБК Уфа (https://ufa.rbc.ru/rss/) вернул 404
+2026-12-03 00:46:49,553 [WARNING] parser: RSS Область45 (Курган) (https://oblast45.ru/rss/) вернул 404
+2026-12-03 00:46:49,587 [WARNING] parser: RSS Буряад Үнэн (Улан-Удэ) (https://burunen.ru/rss/) вернул 404
+2026-12-03 00:46:56,735 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:46:56,735 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Газета.uz (Узбекистан) (https://www.gazeta.uz/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Сахалин.Инфо (https://sakhalin.info/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Азия-Плюс (Таджикистан) (https://asiaplustj.info/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Херсонское информационное агентство (https://herson-news.ru/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Point.md (Молдова) (https://point.md/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Бизнес Online (Казань) (https://www.business-gazeta.ru/rss)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Весьма (Магадан) (https://vesma.today/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Informburo (Казахстан) (https://informburo.kz/rss/)
+2026-12-03 00:47:00,328 [WARNING] parser: Таймаут RSS: Известия Мордовии (https://izvmor.ru/rss/)
+2026-12-03 00:47:00,349 [INFO] parser: Загружено 537 новостей из RSS
+2026-12-03 00:47:00,918 [INFO] __main__: Проверка дубликатов в Telegram-каналах для 10 новостей...
+2026-12-03 00:47:10,628 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:47:10,629 [WARNING] aiogram.dispatcher: Sleep for 1.341419 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:47:23,725 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:47:23,725 [WARNING] aiogram.dispatcher: Sleep for 1.971218 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:47:37,889 [INFO] aiogram.dispatcher: Connection established (tryings = 3, bot id = 9180860298)
+2026-12-03 00:47:47,870 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:47:47,870 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:48:16,283 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:48:16,283 [WARNING] aiogram.dispatcher: Sleep for 1.190514 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:48:29,830 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:48:29,830 [WARNING] aiogram.dispatcher: Sleep for 1.532398 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:48:45,018 [INFO] aiogram.dispatcher: Connection established (tryings = 3, bot id = 9180860298)
+2026-12-03 00:48:54,997 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:48:54,997 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:49:04,352 [INFO] aiogram.dispatcher: Connection established (tryings = 1, bot id = 9180860298)
+2026-12-03 00:49:13,405 [INFO] aiogram.event: Update id=248720508 is handled. Duration 9061 ms by bot id=9180860298
+2026-12-03 00:49:14,352 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:49:14,352 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:49:24,082 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:49:24,082 [WARNING] aiogram.dispatcher: Sleep for 1.424211 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:49:31,606 [INFO] aiogram.dispatcher: Connection established (tryings = 2, bot id = 9180860298)
+2026-12-03 00:49:38,321 [INFO] aiogram.event: Update id=248720509 is handled. Duration 6704 ms by bot id=9180860298
+2026-12-03 00:49:41,588 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:49:41,588 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:49:51,495 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:49:51,496 [WARNING] aiogram.dispatcher: Sleep for 1.378734 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:50:05,442 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:50:05,443 [WARNING] aiogram.dispatcher: Sleep for 1.803668 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:50:16,990 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:50:16,990 [WARNING] aiogram.dispatcher: Sleep for 2.348635 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:50:29,259 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:50:29,260 [WARNING] aiogram.dispatcher: Sleep for 2.861034 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:50:41,861 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:50:41,861 [WARNING] aiogram.dispatcher: Sleep for 3.830946 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:50:55,619 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:50:55,619 [WARNING] aiogram.dispatcher: Sleep for 4.895124 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 00:51:13,974 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:51:13,975 [WARNING] aiogram.dispatcher: Sleep for 5.051612 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 00:51:23,712 [INFO] __main__: Отправлено редактору 96 новостей
+2026-12-03 00:51:23,714 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:51:31,470 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:51:31,470 [WARNING] aiogram.dispatcher: Sleep for 5.053433 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 00:51:49,923 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:51:49,923 [WARNING] aiogram.dispatcher: Sleep for 4.988957 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 00:51:58,183 [INFO] aiogram.dispatcher: Polling stopped
+2026-12-03 00:51:58,439 [INFO] aiogram.dispatcher: Polling stopped for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:51:58,440 [INFO] __main__: Бот остановлен
+2026-12-03 00:53:09,508 [INFO] __main__: Используется прокси: http://td-customer-boRon3eje1jh:qgeVJceyv5n8@gqpj689o.pr.thordata.net:9999
+2026-12-03 00:53:09,744 [INFO] database: База данных инициализирована
+2026-12-03 00:53:09,744 [INFO] __main__: Бот запущен
+2026-12-03 00:53:09,744 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:53:09,750 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:53:10,050 [WARNING] parser: RSS Свободная пресса (https://svpressa.ru/rss/) вернул 404
+2026-12-03 00:53:10,254 [WARNING] parser: RSS ФАС России (новости) (https://fas.gov.ru/rss/news) вернул 404
+2026-12-03 00:53:10,287 [ERROR] parser: Ошибка парсинга RSS Интерфакс (СНГ): Cannot connect to host www.interfax.by:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:10,540 [WARNING] parser: RSS Минэкономразвития (https://economy.gov.ru/rss/news/) вернул 404
+2026-12-03 00:53:11,401 [WARNING] parser: RSS РБК (https://rssexport.rbc.ru/rbc/news/20/full.rss) вернул 404
+2026-12-03 00:53:11,449 [WARNING] parser: RSS Ульяновская правда (https://ulpravda.ru/rss/) вернул 404
+2026-12-03 00:53:11,656 [WARNING] parser: RSS Деловой квартал (Новосибирск) (https://nsk.dk.ru/rss/) вернул 404
+2026-12-03 00:53:11,719 [WARNING] parser: RSS Газета.Ru (https://www.gazeta.ru/rss/lenta.xml) вернул 404
+2026-12-03 00:53:11,727 [ERROR] parser: Ошибка парсинга RSS РБК Иркутск: Cannot connect to host irkutsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:11,869 [ERROR] parser: Ошибка парсинга RSS КрымИнформ: Cannot connect to host kryminform.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:11,878 [ERROR] parser: Ошибка парсинга RSS Луганское информационное агентство: Cannot connect to host lug-info.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lug-info.com'. (_ssl.c:1010)")]
+2026-12-03 00:53:11,878 [ERROR] parser: Ошибка парсинга RSS Тверские ведомости: Cannot connect to host tvervedomosti.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:12,020 [WARNING] parser: RSS Портал поставщиков (https://zakupki.gov.ru/epz/main/public/rss.xml) вернул 404
+2026-12-03 00:53:12,154 [WARNING] parser: RSS РБК Пермь (https://perm.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:12,344 [WARNING] parser: RSS Город на Бире (Биробиджан) (https://gorodnabire.ru/rss/) вернул 404
+2026-12-03 00:53:12,423 [WARNING] parser: RSS Правда ПФО (Чебоксары) (https://pravdapfo.ru/rss/) вернул 403
+2026-12-03 00:53:12,468 [WARNING] parser: RSS Владимирские ведомости (https://vedom.ru/rss/) вернул 404
+2026-12-03 00:53:12,503 [WARNING] parser: RSS Петербургский дневник (https://spbdnevnik.ru/rss/) вернул 404
+2026-12-03 00:53:12,579 [WARNING] parser: RSS Курские известия (https://kursk-izvestia.ru/rss/) вернул 404
+2026-12-03 00:53:12,661 [ERROR] parser: Ошибка парсинга RSS РБК Саратов: Cannot connect to host saratov.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:12,724 [WARNING] parser: RSS ForPost (Севастополь) (https://sevastopol.su/rss/) вернул 404
+2026-12-03 00:53:12,916 [WARNING] parser: RSS Волгоградская правда (https://vpravda.ru/rss/) вернул 404
+2026-12-03 00:53:12,937 [WARNING] parser: RSS РБК Нижний Новгород (https://nn.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:12,937 [WARNING] parser: RSS СенатИнформ (https://senatinform.ru/rss/) вернул 403
+2026-12-03 00:53:12,937 [ERROR] parser: Ошибка парсинга RSS Свойкировский (Киров): Cannot connect to host svoykirovsky.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:12,960 [WARNING] parser: RSS Минстрой (https://minstroyrf.gov.ru/rss/news/) вернул 403
+2026-12-03 00:53:12,992 [WARNING] parser: RSS Минфин России (https://minfin.gov.ru/rss/news/) вернул 404
+2026-12-03 00:53:13,000 [WARNING] parser: RSS Sputnik Армения — Экономика (https://ru.armeniasputnik.am/rss/economy.xml) вернул 404
+2026-12-03 00:53:13,012 [WARNING] parser: RSS Счётная палата (https://ach.gov.ru/rss/news/) вернул 404
+2026-12-03 00:53:13,039 [ERROR] parser: Ошибка парсинга RSS РБК Томск: Cannot connect to host tomsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:13,058 [WARNING] parser: RSS Калужские новости (kp40) (https://kp40.ru/rss/) вернул 404
+2026-12-03 00:53:13,123 [WARNING] parser: RSS Город N (Ростов-на-Дону) (https://gorodn.ru/rss/) вернул 404
+2026-12-03 00:53:13,134 [WARNING] parser: RSS Новая Бурятия (Улан-Удэ) (https://newbur.ru/rss/) вернул 403
+2026-12-03 00:53:13,134 [WARNING] parser: RSS РБК Уфа (https://ufa.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:13,260 [WARNING] parser: RSS Дела (Красноярск) (https://dela.ru/rss/) вернул 403
+2026-12-03 00:53:13,266 [WARNING] parser: RSS Астраханские новости (https://astrakhan-news.ru/rss/) вернул 404
+2026-12-03 00:53:13,569 [WARNING] parser: RSS РБК Ростов (https://rostov.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:13,576 [WARNING] parser: RSS DonDay (Ростов-на-Дону) (https://donday.ru/rss/) вернул 404
+2026-12-03 00:53:13,576 [WARNING] parser: RSS БК55 (Омск) (https://bk55.ru/rss/) вернул 404
+2026-12-03 00:53:13,595 [WARNING] parser: RSS АКИpress (Кыргызстан) (https://akipress.org/rss/) вернул 404
+2026-12-03 00:53:13,914 [INFO] aiogram.dispatcher: Run polling for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:53:13,935 [WARNING] parser: RSS РБК Омск (https://omsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:13,935 [WARNING] parser: RSS Госзаказ (журнал) (https://goszakaz.ru/rss/) вернул 404
+2026-12-03 00:53:13,941 [WARNING] parser: RSS Фонтанка.ру (https://www.fontanka.ru/fontanka.rss) вернул 404
+2026-12-03 00:53:13,974 [WARNING] parser: RSS Башинформ (https://www.bashinform.ru/rss/) вернул 404
+2026-12-03 00:53:14,022 [WARNING] parser: RSS РБК Новосибирск (https://nsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:14,177 [WARNING] parser: RSS Реальное время (Казань) (https://realnoevremya.ru/rss/) вернул 404
+2026-12-03 00:53:14,224 [WARNING] parser: RSS Алтапресс (Барнаул) (https://altapress.ru/rss/) вернул 404
+2026-12-03 00:53:14,233 [WARNING] parser: RSS Клопс (Калининград) (https://klops.ru/rss/) вернул 404
+2026-12-03 00:53:14,259 [WARNING] parser: RSS ПензаИнформ (https://penzainform.ru/rss/) вернул 404
+2026-12-03 00:53:14,305 [ERROR] parser: Ошибка парсинга RSS Ставропольская правда: Cannot connect to host stavprav.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:14,320 [ERROR] parser: Ошибка парсинга RSS Transsibinfo (Хабаровск): Cannot connect to host transsibinfo.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:14,337 [ERROR] parser: Ошибка парсинга RSS Марийская правда: Cannot connect to host mariyskaya-pravda.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:14,367 [ERROR] parser: Ошибка парсинга RSS РБК Челябинск: Cannot connect to host chelyabinsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:14,384 [ERROR] parser: Ошибка парсинга RSS Региональные комментарии (РК): Cannot connect to host rkrp-rpk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'rkrp-rpk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:53:14,526 [ERROR] parser: Ошибка парсинга RSS РБК Владивосток: Cannot connect to host vladivostok.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:14,589 [ERROR] parser: Ошибка парсинга RSS РБК Хабаровск: Cannot connect to host khabarovsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:14,590 [WARNING] parser: RSS Камчатка-Информ (https://kamchatinfo.com/rss/) вернул 403
+2026-12-03 00:53:14,670 [WARNING] parser: RSS ИвановоNews (https://ivanovonews.ru/rss/) вернул 404
+2026-12-03 00:53:14,719 [WARNING] parser: RSS JustMedia (Екатеринбург) (https://justmedia.ru/rss/) вернул 404
+2026-12-03 00:53:14,760 [WARNING] parser: RSS Буряад Үнэн (Улан-Удэ) (https://burunen.ru/rss/) вернул 404
+2026-12-03 00:53:14,795 [WARNING] parser: RSS Блокнот Волгоград (https://bloknot-volgograd.ru/rss/) вернул 403
+2026-12-03 00:53:14,970 [WARNING] parser: RSS Мурманский вестник (https://mvestnik.ru/rss/) вернул 404
+2026-12-03 00:53:15,430 [WARNING] parser: RSS РБК Екатеринбург (https://ekb.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:15,430 [WARNING] parser: RSS Блокнот Ставрополь (https://bloknot-stavropol.ru/rss/) вернул 404
+2026-12-03 00:53:16,287 [WARNING] parser: RSS Деловой квартал (Челябинск) (https://chel.dk.ru/rss/) вернул 404
+2026-12-03 00:53:16,303 [WARNING] parser: RSS РБК Красноярск (https://krasnoyarsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:16,315 [ERROR] parser: Ошибка парсинга RSS РБК Тюмень: Cannot connect to host tyumen.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:16,725 [WARNING] parser: RSS LipetskMedia (https://lipetskmedia.ru/rss/) вернул 404
+2026-12-03 00:53:16,725 [WARNING] parser: RSS Область45 (Курган) (https://oblast45.ru/rss/) вернул 404
+2026-12-03 00:53:16,735 [ERROR] parser: Ошибка парсинга RSS Югополис (Краснодар): Cannot connect to host ugopolis.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:16,746 [ERROR] parser: Ошибка парсинга RSS РБК Самара: Cannot connect to host samara.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:16,916 [WARNING] parser: RSS РБК Краснодар (https://kuban.rbc.ru/rss/) вернул 404
+2026-12-03 00:53:17,098 [WARNING] parser: RSS 73online (Ульяновск) (https://73online.ru/rss/) вернул 404
+2026-12-03 00:53:17,174 [WARNING] parser: RSS Амурская правда (https://ampravda.ru/rss/) вернул 404
+2026-12-03 00:53:17,176 [WARNING] parser: RSS Порт Амур (Благовещенск) (https://portamur.ru/rss/) вернул 404
+2026-12-03 00:53:17,841 [WARNING] parser: RSS Деловой Петербург (https://www.dp.ru/rss/) вернул 404
+2026-12-03 00:53:18,349 [ERROR] parser: Ошибка парсинга RSS РБК Кемерово: Cannot connect to host kemerovo.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:18,360 [WARNING] parser: RSS Комиинформ (https://komiinform.ru/rss/) вернул 404
+2026-12-03 00:53:18,612 [WARNING] parser: RSS Урал56 (Орск) (https://ural56.ru/rss/) вернул 404
+2026-12-03 00:53:18,722 [WARNING] parser: RSS Тамбовская жизнь (https://tamlife.ru/rss/) вернул 404
+2026-12-03 00:53:18,734 [WARNING] parser: RSS Толк (Барнаул) (https://tolknews.ru/rss/) вернул 403
+2026-12-03 00:53:18,734 [ERROR] parser: Ошибка парсинга RSS Вести Томск: Cannot connect to host vestitomsk.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:18,825 [WARNING] parser: RSS АрмИнфо (Армения) (https://arminfo.info/rss/) вернул 500
+2026-12-03 00:53:18,844 [WARNING] parser: RSS Новый компаньон (Пермь) (https://newsko.ru/rss/) вернул 404
+2026-12-03 00:53:18,981 [WARNING] parser: RSS СеверПост (Мурманск) (https://severpost.ru/rss/) вернул 404
+2026-12-03 00:53:19,045 [WARNING] parser: RSS Байкал24 (Иркутск) (https://baikal24.ru/rss/) вернул 404
+2026-12-03 00:53:19,065 [ERROR] parser: Ошибка парсинга RSS РБК Татарстан: Cannot connect to host kazan.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:19,172 [WARNING] parser: RSS Gorod48 (Липецк) (https://gorod48.ru/rss/) вернул 403
+2026-12-03 00:53:19,235 [WARNING] parser: RSS Деловой квартал (Екатеринбург) (https://ekb.dk.ru/rss/) вернул 404
+2026-12-03 00:53:19,536 [ERROR] parser: Ошибка парсинга RSS Деловая газета.Юг: Cannot connect to host delovaya-gazeta-yug.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:20,542 [ERROR] parser: Ошибка парсинга RSS Томский обзор: Cannot connect to host obzor.tomsk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obzor.tomsk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:53:20,596 [ERROR] parser: Ошибка парсинга RSS Чукотка (Анадырь): Cannot connect to host chukotka.rf:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:53:20,611 [WARNING] parser: RSS Курган и курганцы (https://kikonline.ru/rss/) вернул 404
+2026-12-03 00:53:21,149 [WARNING] parser: RSS Донецкое агентство новостей (https://dan-news.ru/rss/) вернул 404
+2026-12-03 00:53:21,338 [WARNING] parser: RSS Континент Сибирь (https://ksonline.ru/rss/) вернул 403
+2026-12-03 00:53:23,360 [WARNING] parser: RSS ФедералПресс (https://fedpress.ru/rss/all.xml) вернул 404
+2026-12-03 00:53:23,902 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:53:23,903 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:53:25,326 [WARNING] parser: Таймаут RSS: Газета.uz (Узбекистан) (https://www.gazeta.uz/rss/)
+2026-12-03 00:53:25,327 [WARNING] parser: Таймаут RSS: Бизнес Online (Казань) (https://www.business-gazeta.ru/rss)
+2026-12-03 00:53:25,327 [WARNING] parser: Таймаут RSS: Сахалин.Инфо (https://sakhalin.info/rss/)
+2026-12-03 00:53:25,327 [WARNING] parser: Таймаут RSS: Informburo (Казахстан) (https://informburo.kz/rss/)
+2026-12-03 00:53:25,328 [WARNING] parser: Таймаут RSS: Известия Мордовии (https://izvmor.ru/rss/)
+2026-12-03 00:53:25,328 [WARNING] parser: Таймаут RSS: Херсонское информационное агентство (https://herson-news.ru/rss/)
+2026-12-03 00:53:25,328 [WARNING] parser: Таймаут RSS: Азия-Плюс (Таджикистан) (https://asiaplustj.info/rss/)
+2026-12-03 00:53:25,329 [WARNING] parser: Таймаут RSS: Point.md (Молдова) (https://point.md/rss/)
+2026-12-03 00:53:25,329 [WARNING] parser: Таймаут RSS: Весьма (Магадан) (https://vesma.today/rss/)
+2026-12-03 00:53:25,348 [INFO] parser: Загружено 537 новостей из RSS
+2026-12-03 00:53:25,922 [INFO] __main__: Проверка дубликатов в Telegram-каналах для 3 новостей...
+2026-12-03 00:53:37,983 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:53:37,983 [WARNING] aiogram.dispatcher: Sleep for 1.313707 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:53:51,761 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:53:51,761 [WARNING] aiogram.dispatcher: Sleep for 1.831100 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:54:02,537 [INFO] __main__: Отправлено редактору 3 новостей
+2026-12-03 00:54:02,540 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:54:05,844 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:54:05,844 [WARNING] aiogram.dispatcher: Sleep for 2.400840 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:54:12,016 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:54:12,016 [WARNING] aiogram.dispatcher: Sleep for 3.030660 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:54:27,637 [INFO] aiogram.dispatcher: Connection established (tryings = 5, bot id = 9180860298)
+2026-12-03 00:54:37,619 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:54:37,619 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:54:51,036 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:54:51,037 [WARNING] aiogram.dispatcher: Sleep for 1.405420 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:55:05,366 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:55:05,366 [WARNING] aiogram.dispatcher: Sleep for 1.851781 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:55:20,540 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:55:20,540 [WARNING] aiogram.dispatcher: Sleep for 2.294588 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:55:35,905 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:55:35,905 [WARNING] aiogram.dispatcher: Sleep for 2.978868 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:55:52,968 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:55:52,968 [WARNING] aiogram.dispatcher: Sleep for 4.012231 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:56:03,330 [INFO] aiogram.dispatcher: Polling stopped
+2026-12-03 00:56:03,584 [INFO] aiogram.dispatcher: Polling stopped for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:56:03,584 [INFO] __main__: Бот остановлен
+2026-12-03 00:57:34,163 [INFO] __main__: Используется прокси: http://td-customer-boRon3eje1jh:qgeVJceyv5n8@gqpj689o.pr.thordata.net:9999
+2026-12-03 00:57:34,397 [INFO] database: База данных инициализирована
+2026-12-03 00:57:34,397 [INFO] __main__: Бот запущен
+2026-12-03 00:57:34,397 [INFO] aiogram.dispatcher: Start polling
+2026-12-03 00:57:34,399 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 00:57:34,529 [WARNING] parser: RSS Свободная пресса (https://svpressa.ru/rss/) вернул 404
+2026-12-03 00:57:34,603 [WARNING] parser: RSS Минфин России (https://minfin.gov.ru/rss/news/) вернул 404
+2026-12-03 00:57:34,699 [WARNING] parser: RSS СенатИнформ (https://senatinform.ru/rss/) вернул 403
+2026-12-03 00:57:34,737 [ERROR] parser: Ошибка парсинга RSS РБК Владивосток: Cannot connect to host vladivostok.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:34,824 [WARNING] parser: RSS РБК (https://rssexport.rbc.ru/rbc/news/20/full.rss) вернул 404
+2026-12-03 00:57:35,095 [WARNING] parser: RSS Госзаказ (журнал) (https://goszakaz.ru/rss/) вернул 404
+2026-12-03 00:57:35,095 [WARNING] parser: RSS Минэкономразвития (https://economy.gov.ru/rss/news/) вернул 404
+2026-12-03 00:57:35,176 [WARNING] parser: RSS РБК Краснодар (https://kuban.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:35,334 [WARNING] parser: RSS Блокнот Волгоград (https://bloknot-volgograd.ru/rss/) вернул 403
+2026-12-03 00:57:35,396 [WARNING] parser: RSS Правда ПФО (Чебоксары) (https://pravdapfo.ru/rss/) вернул 403
+2026-12-03 00:57:35,428 [WARNING] parser: RSS Газета.Ru (https://www.gazeta.ru/rss/lenta.xml) вернул 404
+2026-12-03 00:57:35,639 [WARNING] parser: RSS Минстрой (https://minstroyrf.gov.ru/rss/news/) вернул 403
+2026-12-03 00:57:35,683 [WARNING] parser: RSS Буряад Үнэн (Улан-Удэ) (https://burunen.ru/rss/) вернул 404
+2026-12-03 00:57:35,731 [ERROR] parser: Ошибка парсинга RSS РБК Самара: Cannot connect to host samara.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:35,731 [WARNING] parser: RSS РБК Пермь (https://perm.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:35,750 [WARNING] parser: RSS ФАС России (новости) (https://fas.gov.ru/rss/news) вернул 404
+2026-12-03 00:57:35,883 [WARNING] parser: RSS Петербургский дневник (https://spbdnevnik.ru/rss/) вернул 404
+2026-12-03 00:57:35,906 [WARNING] parser: RSS Байкал24 (Иркутск) (https://baikal24.ru/rss/) вернул 404
+2026-12-03 00:57:36,195 [ERROR] parser: Ошибка парсинга RSS Марийская правда: Cannot connect to host mariyskaya-pravda.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:36,209 [WARNING] parser: RSS Блокнот Ставрополь (https://bloknot-stavropol.ru/rss/) вернул 404
+2026-12-03 00:57:36,256 [WARNING] parser: RSS Камчатка-Информ (https://kamchatinfo.com/rss/) вернул 403
+2026-12-03 00:57:36,366 [WARNING] parser: RSS Счётная палата (https://ach.gov.ru/rss/news/) вернул 404
+2026-12-03 00:57:36,396 [WARNING] parser: RSS Владимирские ведомости (https://vedom.ru/rss/) вернул 404
+2026-12-03 00:57:36,419 [ERROR] parser: Ошибка парсинга RSS КрымИнформ: Cannot connect to host kryminform.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:36,428 [INFO] aiogram.dispatcher: Run polling for bot @VGZNews_bot id=9180860298 - 'VGZNewsbot'
+2026-12-03 00:57:36,454 [WARNING] parser: RSS Деловой квартал (Екатеринбург) (https://ekb.dk.ru/rss/) вернул 404
+2026-12-03 00:57:36,557 [WARNING] parser: RSS Фонтанка.ру (https://www.fontanka.ru/fontanka.rss) вернул 404
+2026-12-03 00:57:36,604 [WARNING] parser: RSS ИвановоNews (https://ivanovonews.ru/rss/) вернул 404
+2026-12-03 00:57:36,617 [ERROR] parser: Ошибка парсинга RSS Томский обзор: Cannot connect to host obzor.tomsk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obzor.tomsk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:57:36,619 [WARNING] parser: RSS Алтапресс (Барнаул) (https://altapress.ru/rss/) вернул 404
+2026-12-03 00:57:36,662 [ERROR] parser: Ошибка парсинга RSS РБК Томск: Cannot connect to host tomsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:36,697 [WARNING] parser: RSS СеверПост (Мурманск) (https://severpost.ru/rss/) вернул 404
+2026-12-03 00:57:36,768 [ERROR] parser: Ошибка парсинга RSS Региональные комментарии (РК): Cannot connect to host rkrp-rpk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'rkrp-rpk.ru'. (_ssl.c:1010)")]
+2026-12-03 00:57:36,880 [WARNING] parser: RSS Волгоградская правда (https://vpravda.ru/rss/) вернул 404
+2026-12-03 00:57:37,000 [WARNING] parser: RSS Клопс (Калининград) (https://klops.ru/rss/) вернул 404
+2026-12-03 00:57:37,093 [WARNING] parser: RSS Толк (Барнаул) (https://tolknews.ru/rss/) вернул 403
+2026-12-03 00:57:37,191 [ERROR] parser: Ошибка парсинга RSS Интерфакс (СНГ): Cannot connect to host www.interfax.by:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,291 [WARNING] parser: RSS ПензаИнформ (https://penzainform.ru/rss/) вернул 404
+2026-12-03 00:57:37,297 [ERROR] parser: Ошибка парсинга RSS Чукотка (Анадырь): Cannot connect to host chukotka.rf:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,400 [ERROR] parser: Ошибка парсинга RSS РБК Челябинск: Cannot connect to host chelyabinsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,527 [ERROR] parser: Ошибка парсинга RSS РБК Тюмень: Cannot connect to host tyumen.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,560 [ERROR] parser: Ошибка парсинга RSS Transsibinfo (Хабаровск): Cannot connect to host transsibinfo.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,591 [WARNING] parser: RSS ForPost (Севастополь) (https://sevastopol.su/rss/) вернул 404
+2026-12-03 00:57:37,648 [WARNING] parser: RSS Ульяновская правда (https://ulpravda.ru/rss/) вернул 404
+2026-12-03 00:57:37,648 [WARNING] parser: RSS БК55 (Омск) (https://bk55.ru/rss/) вернул 404
+2026-12-03 00:57:37,648 [ERROR] parser: Ошибка парсинга RSS РБК Татарстан: Cannot connect to host kazan.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,656 [WARNING] parser: RSS Деловой Петербург (https://www.dp.ru/rss/) вернул 404
+2026-12-03 00:57:37,656 [ERROR] parser: Ошибка парсинга RSS РБК Саратов: Cannot connect to host saratov.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:37,844 [WARNING] parser: RSS Дела (Красноярск) (https://dela.ru/rss/) вернул 403
+2026-12-03 00:57:37,846 [WARNING] parser: RSS Курские известия (https://kursk-izvestia.ru/rss/) вернул 404
+2026-12-03 00:57:37,871 [WARNING] parser: RSS Деловой квартал (Челябинск) (https://chel.dk.ru/rss/) вернул 404
+2026-12-03 00:57:38,034 [WARNING] parser: RSS РБК Екатеринбург (https://ekb.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:38,176 [WARNING] parser: RSS АКИpress (Кыргызстан) (https://akipress.org/rss/) вернул 404
+2026-12-03 00:57:38,176 [WARNING] parser: RSS ФедералПресс (https://fedpress.ru/rss/all.xml) вернул 404
+2026-12-03 00:57:38,272 [WARNING] parser: RSS Мурманский вестник (https://mvestnik.ru/rss/) вернул 404
+2026-12-03 00:57:38,415 [WARNING] parser: RSS Комиинформ (https://komiinform.ru/rss/) вернул 404
+2026-12-03 00:57:38,437 [WARNING] parser: RSS DonDay (Ростов-на-Дону) (https://donday.ru/rss/) вернул 404
+2026-12-03 00:57:38,825 [WARNING] parser: RSS РБК Ростов (https://rostov.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:38,859 [WARNING] parser: RSS Область45 (Курган) (https://oblast45.ru/rss/) вернул 404
+2026-12-03 00:57:38,936 [ERROR] parser: Ошибка парсинга RSS Ставропольская правда: Cannot connect to host stavprav.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:39,049 [WARNING] parser: RSS Новый компаньон (Пермь) (https://newsko.ru/rss/) вернул 404
+2026-12-03 00:57:39,118 [WARNING] parser: RSS Тамбовская жизнь (https://tamlife.ru/rss/) вернул 404
+2026-12-03 00:57:39,182 [WARNING] parser: RSS Башинформ (https://www.bashinform.ru/rss/) вернул 404
+2026-12-03 00:57:39,197 [WARNING] parser: RSS Gorod48 (Липецк) (https://gorod48.ru/rss/) вернул 403
+2026-12-03 00:57:39,246 [WARNING] parser: RSS Калужские новости (kp40) (https://kp40.ru/rss/) вернул 404
+2026-12-03 00:57:39,336 [WARNING] parser: RSS АрмИнфо (Армения) (https://arminfo.info/rss/) вернул 500
+2026-12-03 00:57:39,587 [WARNING] parser: RSS Город на Бире (Биробиджан) (https://gorodnabire.ru/rss/) вернул 404
+2026-12-03 00:57:39,605 [WARNING] parser: RSS РБК Красноярск (https://krasnoyarsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:39,622 [WARNING] parser: RSS РБК Уфа (https://ufa.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:39,755 [WARNING] parser: RSS LipetskMedia (https://lipetskmedia.ru/rss/) вернул 404
+2026-12-03 00:57:39,772 [WARNING] parser: RSS Урал56 (Орск) (https://ural56.ru/rss/) вернул 404
+2026-12-03 00:57:39,908 [WARNING] parser: RSS 73online (Ульяновск) (https://73online.ru/rss/) вернул 404
+2026-12-03 00:57:39,947 [WARNING] parser: RSS JustMedia (Екатеринбург) (https://justmedia.ru/rss/) вернул 404
+2026-12-03 00:57:40,225 [WARNING] parser: RSS Амурская правда (https://ampravda.ru/rss/) вернул 404
+2026-12-03 00:57:40,628 [WARNING] parser: RSS РБК Нижний Новгород (https://nn.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:40,993 [WARNING] parser: RSS Деловой квартал (Новосибирск) (https://nsk.dk.ru/rss/) вернул 404
+2026-12-03 00:57:41,104 [WARNING] parser: RSS Новая Бурятия (Улан-Удэ) (https://newbur.ru/rss/) вернул 403
+2026-12-03 00:57:41,230 [WARNING] parser: RSS Порт Амур (Благовещенск) (https://portamur.ru/rss/) вернул 404
+2026-12-03 00:57:41,356 [WARNING] parser: RSS Реальное время (Казань) (https://realnoevremya.ru/rss/) вернул 404
+2026-12-03 00:57:41,562 [WARNING] parser: RSS Курган и курганцы (https://kikonline.ru/rss/) вернул 404
+2026-12-03 00:57:41,632 [ERROR] parser: Ошибка парсинга RSS Югополис (Краснодар): Cannot connect to host ugopolis.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:41,646 [ERROR] parser: Ошибка парсинга RSS Тверские ведомости: Cannot connect to host tvervedomosti.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:41,646 [ERROR] parser: Ошибка парсинга RSS РБК Иркутск: Cannot connect to host irkutsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:41,657 [ERROR] parser: Ошибка парсинга RSS Вести Томск: Cannot connect to host vestitomsk.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:41,664 [ERROR] parser: Ошибка парсинга RSS Деловая газета.Юг: Cannot connect to host delovaya-gazeta-yug.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:41,747 [ERROR] parser: Ошибка парсинга RSS РБК Кемерово: Cannot connect to host kemerovo.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:41,747 [ERROR] parser: Ошибка парсинга RSS Свойкировский (Киров): Cannot connect to host svoykirovsky.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:43,016 [WARNING] parser: RSS Донецкое агентство новостей (https://dan-news.ru/rss/) вернул 404
+2026-12-03 00:57:43,089 [WARNING] parser: RSS РБК Омск (https://omsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:43,100 [WARNING] parser: RSS Портал поставщиков (https://zakupki.gov.ru/epz/main/public/rss.xml) вернул 404
+2026-12-03 00:57:43,111 [ERROR] parser: Ошибка парсинга RSS РБК Хабаровск: Cannot connect to host khabarovsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 00:57:43,244 [WARNING] parser: RSS Астраханские новости (https://astrakhan-news.ru/rss/) вернул 404
+2026-12-03 00:57:43,280 [WARNING] parser: RSS РБК Новосибирск (https://nsk.rbc.ru/rss/) вернул 404
+2026-12-03 00:57:43,400 [WARNING] parser: RSS Город N (Ростов-на-Дону) (https://gorodn.ru/rss/) вернул 404
+2026-12-03 00:57:43,424 [ERROR] parser: Ошибка парсинга RSS Луганское информационное агентство: Cannot connect to host lug-info.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lug-info.com'. (_ssl.c:1010)")]
+2026-12-03 00:57:44,960 [WARNING] parser: RSS Континент Сибирь (https://ksonline.ru/rss/) вернул 403
+2026-12-03 00:57:45,036 [WARNING] parser: RSS Sputnik Армения — Экономика (https://ru.armeniasputnik.am/rss/economy.xml) вернул 404
+2026-12-03 00:57:46,427 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:57:46,427 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:57:50,329 [WARNING] parser: Таймаут RSS: Бизнес Online (Казань) (https://www.business-gazeta.ru/rss)
+2026-12-03 00:57:50,329 [WARNING] parser: Таймаут RSS: Point.md (Молдова) (https://point.md/rss/)
+2026-12-03 00:57:50,329 [WARNING] parser: Таймаут RSS: Informburo (Казахстан) (https://informburo.kz/rss/)
+2026-12-03 00:57:50,330 [WARNING] parser: Таймаут RSS: Сахалин.Инфо (https://sakhalin.info/rss/)
+2026-12-03 00:57:50,330 [WARNING] parser: Таймаут RSS: Газета.uz (Узбекистан) (https://www.gazeta.uz/rss/)
+2026-12-03 00:57:50,330 [WARNING] parser: Таймаут RSS: Херсонское информационное агентство (https://herson-news.ru/rss/)
+2026-12-03 00:57:50,331 [WARNING] parser: Таймаут RSS: Весьма (Магадан) (https://vesma.today/rss/)
+2026-12-03 00:57:50,331 [WARNING] parser: Таймаут RSS: Рабочий путь (Смоленск) (https://rabochy-put.ru/rss/)
+2026-12-03 00:57:50,332 [WARNING] parser: Таймаут RSS: Азия-Плюс (Таджикистан) (https://asiaplustj.info/rss/)
+2026-12-03 00:57:50,344 [INFO] parser: Загружено 547 новостей из RSS
+2026-12-03 00:57:50,865 [INFO] __main__: Проверка дубликатов в Telegram-каналах для 10 новостей...
+2026-12-03 00:58:00,379 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:58:00,380 [WARNING] aiogram.dispatcher: Sleep for 1.371287 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:58:15,053 [INFO] aiogram.dispatcher: Connection established (tryings = 2, bot id = 9180860298)
+2026-12-03 00:58:25,035 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:58:25,035 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 00:58:39,893 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:58:39,894 [WARNING] aiogram.dispatcher: Sleep for 1.170361 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 00:58:53,740 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:58:53,740 [WARNING] aiogram.dispatcher: Sleep for 1.602369 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 00:59:08,854 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:59:08,854 [WARNING] aiogram.dispatcher: Sleep for 2.155742 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 00:59:22,460 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:59:22,461 [WARNING] aiogram.dispatcher: Sleep for 2.847494 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 00:59:38,626 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:59:38,626 [WARNING] aiogram.dispatcher: Sleep for 3.588063 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 00:59:55,692 [INFO] __main__: Отправлено редактору 12 новостей
+2026-12-03 00:59:55,695 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 00:59:55,865 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 00:59:55,866 [WARNING] aiogram.dispatcher: Sleep for 4.491349 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 01:00:05,152 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:00:05,152 [WARNING] aiogram.dispatcher: Sleep for 5.055989 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 01:00:22,527 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:00:22,527 [WARNING] aiogram.dispatcher: Sleep for 5.014358 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 01:00:40,631 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:00:40,632 [WARNING] aiogram.dispatcher: Sleep for 5.019286 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 01:00:57,927 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:00:57,928 [WARNING] aiogram.dispatcher: Sleep for 5.151400 seconds and try again... (tryings = 10, bot id = 9180860298)
+2026-12-03 01:01:15,306 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:01:15,307 [WARNING] aiogram.dispatcher: Sleep for 4.987897 seconds and try again... (tryings = 11, bot id = 9180860298)
+2026-12-03 01:01:33,258 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:01:33,258 [WARNING] aiogram.dispatcher: Sleep for 4.956635 seconds and try again... (tryings = 12, bot id = 9180860298)
+2026-12-03 01:01:51,413 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:01:51,413 [WARNING] aiogram.dispatcher: Sleep for 4.978331 seconds and try again... (tryings = 13, bot id = 9180860298)
+2026-12-03 01:02:08,813 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:02:08,813 [WARNING] aiogram.dispatcher: Sleep for 4.873391 seconds and try again... (tryings = 14, bot id = 9180860298)
+2026-12-03 01:02:26,113 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:02:26,113 [WARNING] aiogram.dispatcher: Sleep for 5.083450 seconds and try again... (tryings = 15, bot id = 9180860298)
+2026-12-03 01:02:43,423 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:02:43,423 [WARNING] aiogram.dispatcher: Sleep for 4.848779 seconds and try again... (tryings = 16, bot id = 9180860298)
+2026-12-03 01:03:01,209 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:03:01,209 [WARNING] aiogram.dispatcher: Sleep for 4.988579 seconds and try again... (tryings = 17, bot id = 9180860298)
+2026-12-03 01:03:19,342 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:03:19,343 [WARNING] aiogram.dispatcher: Sleep for 4.980368 seconds and try again... (tryings = 18, bot id = 9180860298)
+2026-12-03 01:03:36,666 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:03:36,666 [WARNING] aiogram.dispatcher: Sleep for 5.111373 seconds and try again... (tryings = 19, bot id = 9180860298)
+2026-12-03 01:03:55,360 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:03:55,360 [WARNING] aiogram.dispatcher: Sleep for 4.959066 seconds and try again... (tryings = 20, bot id = 9180860298)
+2026-12-03 01:04:13,267 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:04:13,267 [WARNING] aiogram.dispatcher: Sleep for 5.093058 seconds and try again... (tryings = 21, bot id = 9180860298)
+2026-12-03 01:04:31,007 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:04:31,007 [WARNING] aiogram.dispatcher: Sleep for 4.925157 seconds and try again... (tryings = 22, bot id = 9180860298)
+2026-12-03 01:04:48,571 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:04:48,571 [WARNING] aiogram.dispatcher: Sleep for 4.993755 seconds and try again... (tryings = 23, bot id = 9180860298)
+2026-12-03 01:05:05,916 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:05:05,916 [WARNING] aiogram.dispatcher: Sleep for 5.019072 seconds and try again... (tryings = 24, bot id = 9180860298)
+2026-12-03 01:05:23,474 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:05:23,475 [WARNING] aiogram.dispatcher: Sleep for 5.074874 seconds and try again... (tryings = 25, bot id = 9180860298)
+2026-12-03 01:05:40,837 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:05:40,837 [WARNING] aiogram.dispatcher: Sleep for 5.005159 seconds and try again... (tryings = 26, bot id = 9180860298)
+2026-12-03 01:05:58,389 [INFO] aiogram.dispatcher: Connection established (tryings = 27, bot id = 9180860298)
+2026-12-03 01:06:08,378 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:06:08,378 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 01:06:21,543 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:06:21,544 [WARNING] aiogram.dispatcher: Sleep for 1.185939 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 01:06:36,215 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:06:36,215 [WARNING] aiogram.dispatcher: Sleep for 1.546251 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 01:06:51,922 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:06:51,922 [WARNING] aiogram.dispatcher: Sleep for 2.070885 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 01:07:06,515 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:07:06,516 [WARNING] aiogram.dispatcher: Sleep for 2.797296 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 01:07:21,909 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:07:21,909 [WARNING] aiogram.dispatcher: Sleep for 3.600791 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 01:07:37,741 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:07:37,742 [WARNING] aiogram.dispatcher: Sleep for 4.554255 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 01:07:54,291 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:07:54,291 [WARNING] aiogram.dispatcher: Sleep for 4.914606 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 01:08:12,013 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:08:12,013 [WARNING] aiogram.dispatcher: Sleep for 4.926780 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 01:08:29,551 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:08:29,551 [WARNING] aiogram.dispatcher: Sleep for 5.053285 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 01:08:46,879 [INFO] aiogram.dispatcher: Connection established (tryings = 10, bot id = 9180860298)
+2026-12-03 01:08:56,870 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:08:56,870 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 01:09:10,556 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:09:10,556 [WARNING] aiogram.dispatcher: Sleep for 1.282084 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 01:09:24,914 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:09:24,914 [WARNING] aiogram.dispatcher: Sleep for 1.620527 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 01:09:40,295 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:09:40,295 [WARNING] aiogram.dispatcher: Sleep for 2.084735 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 01:09:54,654 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:09:54,654 [WARNING] aiogram.dispatcher: Sleep for 2.731352 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 01:10:10,146 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:10:10,147 [WARNING] aiogram.dispatcher: Sleep for 3.558970 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 01:10:25,742 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:10:25,742 [WARNING] aiogram.dispatcher: Sleep for 4.591194 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 01:10:42,770 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:10:42,770 [WARNING] aiogram.dispatcher: Sleep for 5.132585 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 01:11:00,472 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:11:00,472 [WARNING] aiogram.dispatcher: Sleep for 5.041475 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 01:11:17,844 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:11:17,844 [WARNING] aiogram.dispatcher: Sleep for 4.991086 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 01:11:35,399 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:11:35,399 [WARNING] aiogram.dispatcher: Sleep for 5.000186 seconds and try again... (tryings = 10, bot id = 9180860298)
+2026-12-03 01:11:54,621 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:11:54,621 [WARNING] aiogram.dispatcher: Sleep for 5.179989 seconds and try again... (tryings = 11, bot id = 9180860298)
+2026-12-03 01:12:12,361 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:12:12,361 [WARNING] aiogram.dispatcher: Sleep for 4.909570 seconds and try again... (tryings = 12, bot id = 9180860298)
+2026-12-03 01:12:30,713 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:12:30,713 [WARNING] aiogram.dispatcher: Sleep for 5.165568 seconds and try again... (tryings = 13, bot id = 9180860298)
+2026-12-03 01:12:48,161 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:12:48,161 [WARNING] aiogram.dispatcher: Sleep for 5.013662 seconds and try again... (tryings = 14, bot id = 9180860298)
+2026-12-03 01:13:05,117 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:13:05,117 [WARNING] aiogram.dispatcher: Sleep for 4.806108 seconds and try again... (tryings = 15, bot id = 9180860298)
+2026-12-03 01:13:23,192 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:13:23,192 [WARNING] aiogram.dispatcher: Sleep for 4.920768 seconds and try again... (tryings = 16, bot id = 9180860298)
+2026-12-03 01:13:41,809 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:13:41,815 [WARNING] aiogram.dispatcher: Sleep for 5.103767 seconds and try again... (tryings = 17, bot id = 9180860298)
+2026-12-03 01:13:58,542 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:13:58,542 [WARNING] aiogram.dispatcher: Sleep for 5.091410 seconds and try again... (tryings = 18, bot id = 9180860298)
+2026-12-03 01:14:16,116 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:14:16,116 [WARNING] aiogram.dispatcher: Sleep for 4.988268 seconds and try again... (tryings = 19, bot id = 9180860298)
+2026-12-03 01:14:34,721 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:14:34,721 [WARNING] aiogram.dispatcher: Sleep for 4.878988 seconds and try again... (tryings = 20, bot id = 9180860298)
+2026-12-03 01:14:51,759 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:14:51,759 [WARNING] aiogram.dispatcher: Sleep for 4.855625 seconds and try again... (tryings = 21, bot id = 9180860298)
+2026-12-03 01:14:55,704 [INFO] __main__: Плановая проверка новостей (интервал: 15 мин.)
+2026-12-03 01:14:55,845 [WARNING] parser: RSS Свободная пресса (https://svpressa.ru/rss/) вернул 404
+2026-12-03 01:14:55,878 [WARNING] parser: RSS Госзаказ (журнал) (https://goszakaz.ru/rss/) вернул 404
+2026-12-03 01:14:55,894 [WARNING] parser: RSS СенатИнформ (https://senatinform.ru/rss/) вернул 403
+2026-12-03 01:14:55,911 [WARNING] parser: RSS РБК (https://rssexport.rbc.ru/rbc/news/20/full.rss) вернул 404
+2026-12-03 01:14:55,926 [WARNING] parser: RSS ФАС России (новости) (https://fas.gov.ru/rss/news) вернул 404
+2026-12-03 01:14:55,956 [WARNING] parser: RSS Минстрой (https://minstroyrf.gov.ru/rss/news/) вернул 403
+2026-12-03 01:14:56,026 [WARNING] parser: RSS Минфин России (https://minfin.gov.ru/rss/news/) вернул 404
+2026-12-03 01:14:56,037 [WARNING] parser: RSS Счётная палата (https://ach.gov.ru/rss/news/) вернул 404
+2026-12-03 01:14:56,037 [ERROR] parser: Ошибка парсинга RSS РБК Татарстан: Cannot connect to host kazan.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:56,053 [WARNING] parser: RSS Газета.Ru (https://www.gazeta.ru/rss/lenta.xml) вернул 404
+2026-12-03 01:14:56,069 [ERROR] parser: Ошибка парсинга RSS РБК Тюмень: Cannot connect to host tyumen.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:56,069 [ERROR] parser: Ошибка парсинга RSS РБК Иркутск: Cannot connect to host irkutsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:56,338 [WARNING] parser: RSS ИвановоNews (https://ivanovonews.ru/rss/) вернул 404
+2026-12-03 01:14:56,338 [WARNING] parser: RSS Минэкономразвития (https://economy.gov.ru/rss/news/) вернул 404
+2026-12-03 01:14:56,402 [WARNING] parser: RSS Портал поставщиков (https://zakupki.gov.ru/epz/main/public/rss.xml) вернул 404
+2026-12-03 01:14:56,417 [WARNING] parser: RSS Донецкое агентство новостей (https://dan-news.ru/rss/) вернул 404
+2026-12-03 01:14:56,417 [WARNING] parser: RSS Байкал24 (Иркутск) (https://baikal24.ru/rss/) вернул 404
+2026-12-03 01:14:56,417 [WARNING] parser: RSS Город на Бире (Биробиджан) (https://gorodnabire.ru/rss/) вернул 404
+2026-12-03 01:14:56,417 [ERROR] parser: Ошибка парсинга RSS Свойкировский (Киров): Cannot connect to host svoykirovsky.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:56,417 [ERROR] parser: Ошибка парсинга RSS Вести Томск: Cannot connect to host vestitomsk.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:56,471 [WARNING] parser: RSS РБК Пермь (https://perm.rbc.ru/rss/) вернул 404
+2026-12-03 01:14:56,529 [WARNING] parser: RSS РБК Омск (https://omsk.rbc.ru/rss/) вернул 404
+2026-12-03 01:14:56,657 [WARNING] parser: RSS Фонтанка.ру (https://www.fontanka.ru/fontanka.rss) вернул 404
+2026-12-03 01:14:56,657 [WARNING] parser: RSS Бизнес Online (Казань) (https://www.business-gazeta.ru/rss) вернул 404
+2026-12-03 01:14:56,657 [WARNING] parser: RSS Тамбовская жизнь (https://tamlife.ru/rss/) вернул 404
+2026-12-03 01:14:56,785 [WARNING] parser: RSS АКИpress (Кыргызстан) (https://akipress.org/rss/) вернул 404
+2026-12-03 01:14:56,831 [WARNING] parser: RSS Амурская правда (https://ampravda.ru/rss/) вернул 404
+2026-12-03 01:14:56,896 [WARNING] parser: RSS Блокнот Ставрополь (https://bloknot-stavropol.ru/rss/) вернул 404
+2026-12-03 01:14:56,896 [WARNING] parser: RSS РБК Краснодар (https://kuban.rbc.ru/rss/) вернул 404
+2026-12-03 01:14:56,909 [WARNING] parser: RSS Правда ПФО (Чебоксары) (https://pravdapfo.ru/rss/) вернул 403
+2026-12-03 01:14:56,909 [WARNING] parser: RSS Деловой квартал (Челябинск) (https://chel.dk.ru/rss/) вернул 404
+2026-12-03 01:14:56,927 [WARNING] parser: RSS Деловой Петербург (https://www.dp.ru/rss/) вернул 404
+2026-12-03 01:14:56,927 [WARNING] parser: RSS ПензаИнформ (https://penzainform.ru/rss/) вернул 404
+2026-12-03 01:14:56,927 [ERROR] parser: Ошибка парсинга RSS РБК Челябинск: Cannot connect to host chelyabinsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:56,989 [WARNING] parser: RSS LipetskMedia (https://lipetskmedia.ru/rss/) вернул 404
+2026-12-03 01:14:57,036 [ERROR] parser: Ошибка парсинга RSS Луганское информационное агентство: Cannot connect to host lug-info.com:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lug-info.com'. (_ssl.c:1010)")]
+2026-12-03 01:14:57,036 [WARNING] parser: RSS Деловой квартал (Екатеринбург) (https://ekb.dk.ru/rss/) вернул 404
+2026-12-03 01:14:57,127 [ERROR] parser: Ошибка парсинга RSS Transsibinfo (Хабаровск): Cannot connect to host transsibinfo.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,151 [ERROR] parser: Ошибка парсинга RSS РБК Кемерово: Cannot connect to host kemerovo.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,211 [WARNING] parser: RSS Ульяновская правда (https://ulpravda.ru/rss/) вернул 404
+2026-12-03 01:14:57,211 [ERROR] parser: Ошибка парсинга RSS Чукотка (Анадырь): Cannot connect to host chukotka.rf:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,327 [ERROR] parser: Ошибка парсинга RSS Тверские ведомости: Cannot connect to host tvervedomosti.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,327 [ERROR] parser: Ошибка парсинга RSS Югополис (Краснодар): Cannot connect to host ugopolis.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,432 [WARNING] parser: RSS РБК Новосибирск (https://nsk.rbc.ru/rss/) вернул 404
+2026-12-03 01:14:57,435 [WARNING] parser: RSS Курские известия (https://kursk-izvestia.ru/rss/) вернул 404
+2026-12-03 01:14:57,479 [ERROR] parser: Ошибка парсинга RSS РБК Томск: Cannot connect to host tomsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,479 [WARNING] parser: RSS Дела (Красноярск) (https://dela.ru/rss/) вернул 403
+2026-12-03 01:14:57,487 [ERROR] parser: Ошибка парсинга RSS Марийская правда: Cannot connect to host mariyskaya-pravda.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:57,495 [WARNING] parser: RSS Комиинформ (https://komiinform.ru/rss/) вернул 404
+2026-12-03 01:14:57,513 [WARNING] parser: RSS Sputnik Армения — Экономика (https://ru.armeniasputnik.am/rss/economy.xml) вернул 404
+2026-12-03 01:14:57,529 [WARNING] parser: RSS Мурманский вестник (https://mvestnik.ru/rss/) вернул 404
+2026-12-03 01:14:57,608 [WARNING] parser: RSS Новый компаньон (Пермь) (https://newsko.ru/rss/) вернул 404
+2026-12-03 01:14:57,624 [WARNING] parser: RSS JustMedia (Екатеринбург) (https://justmedia.ru/rss/) вернул 404
+2026-12-03 01:14:57,640 [WARNING] parser: RSS Волгоградская правда (https://vpravda.ru/rss/) вернул 404
+2026-12-03 01:14:57,702 [WARNING] parser: RSS Буряад Үнэн (Улан-Удэ) (https://burunen.ru/rss/) вернул 404
+2026-12-03 01:14:57,765 [WARNING] parser: RSS Континент Сибирь (https://ksonline.ru/rss/) вернул 403
+2026-12-03 01:14:57,876 [WARNING] parser: RSS Город N (Ростов-на-Дону) (https://gorodn.ru/rss/) вернул 404
+2026-12-03 01:14:58,160 [WARNING] parser: RSS Урал56 (Орск) (https://ural56.ru/rss/) вернул 404
+2026-12-03 01:14:58,229 [ERROR] parser: Ошибка парсинга RSS КрымИнформ: Cannot connect to host kryminform.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:58,286 [WARNING] parser: RSS Реальное время (Казань) (https://realnoevremya.ru/rss/) вернул 404
+2026-12-03 01:14:58,629 [WARNING] parser: RSS 73online (Ульяновск) (https://73online.ru/rss/) вернул 404
+2026-12-03 01:14:58,764 [ERROR] parser: Ошибка парсинга RSS Региональные комментарии (РК): Cannot connect to host rkrp-rpk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'rkrp-rpk.ru'. (_ssl.c:1010)")]
+2026-12-03 01:14:58,764 [ERROR] parser: Ошибка парсинга RSS Томский обзор: Cannot connect to host obzor.tomsk.ru:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'obzor.tomsk.ru'. (_ssl.c:1010)")]
+2026-12-03 01:14:58,764 [WARNING] parser: RSS ForPost (Севастополь) (https://sevastopol.su/rss/) вернул 404
+2026-12-03 01:14:58,775 [WARNING] parser: RSS Астраханские новости (https://astrakhan-news.ru/rss/) вернул 404
+2026-12-03 01:14:58,791 [ERROR] parser: Ошибка парсинга RSS Ставропольская правда: Cannot connect to host stavprav.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:58,887 [WARNING] parser: RSS СеверПост (Мурманск) (https://severpost.ru/rss/) вернул 404
+2026-12-03 01:14:59,062 [WARNING] parser: RSS Блокнот Волгоград (https://bloknot-volgograd.ru/rss/) вернул 403
+2026-12-03 01:14:59,062 [WARNING] parser: RSS БК55 (Омск) (https://bk55.ru/rss/) вернул 404
+2026-12-03 01:14:59,062 [WARNING] parser: RSS Башинформ (https://www.bashinform.ru/rss/) вернул 404
+2026-12-03 01:14:59,093 [ERROR] parser: Ошибка парсинга RSS РБК Самара: Cannot connect to host samara.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:59,158 [WARNING] parser: RSS РБК Красноярск (https://krasnoyarsk.rbc.ru/rss/) вернул 404
+2026-12-03 01:14:59,158 [WARNING] parser: RSS Курган и курганцы (https://kikonline.ru/rss/) вернул 404
+2026-12-03 01:14:59,158 [ERROR] parser: Ошибка парсинга RSS РБК Владивосток: Cannot connect to host vladivostok.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:59,206 [WARNING] parser: RSS Владимирские ведомости (https://vedom.ru/rss/) вернул 404
+2026-12-03 01:14:59,301 [WARNING] parser: RSS DonDay (Ростов-на-Дону) (https://donday.ru/rss/) вернул 404
+2026-12-03 01:14:59,396 [WARNING] parser: RSS Клопс (Калининград) (https://klops.ru/rss/) вернул 404
+2026-12-03 01:14:59,396 [WARNING] parser: RSS Толк (Барнаул) (https://tolknews.ru/rss/) вернул 403
+2026-12-03 01:14:59,475 [WARNING] parser: RSS Камчатка-Информ (https://kamchatinfo.com/rss/) вернул 403
+2026-12-03 01:14:59,505 [ERROR] parser: Ошибка парсинга RSS Интерфакс (СНГ): Cannot connect to host www.interfax.by:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:59,531 [ERROR] parser: Ошибка парсинга RSS РБК Хабаровск: Cannot connect to host khabarovsk.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:14:59,679 [WARNING] parser: RSS Алтапресс (Барнаул) (https://altapress.ru/rss/) вернул 404
+2026-12-03 01:14:59,887 [WARNING] parser: RSS РБК Екатеринбург (https://ekb.rbc.ru/rss/) вернул 404
+2026-12-03 01:14:59,943 [WARNING] parser: RSS Порт Амур (Благовещенск) (https://portamur.ru/rss/) вернул 404
+2026-12-03 01:15:00,000 [WARNING] parser: RSS АрмИнфо (Армения) (https://arminfo.info/rss/) вернул 500
+2026-12-03 01:15:00,126 [WARNING] parser: RSS Деловой квартал (Новосибирск) (https://nsk.dk.ru/rss/) вернул 404
+2026-12-03 01:15:00,314 [WARNING] parser: RSS РБК Нижний Новгород (https://nn.rbc.ru/rss/) вернул 404
+2026-12-03 01:15:00,432 [WARNING] parser: RSS ФедералПресс (https://fedpress.ru/rss/all.xml) вернул 404
+2026-12-03 01:15:00,521 [ERROR] parser: Ошибка парсинга RSS РБК Саратов: Cannot connect to host saratov.rbc.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:15:00,742 [WARNING] parser: RSS РБК Уфа (https://ufa.rbc.ru/rss/) вернул 404
+2026-12-03 01:15:00,742 [WARNING] parser: RSS РБК Ростов (https://rostov.rbc.ru/rss/) вернул 404
+2026-12-03 01:15:00,772 [ERROR] parser: Ошибка парсинга RSS Деловая газета.Юг: Cannot connect to host delovaya-gazeta-yug.ru:443 ssl:default [getaddrinfo failed]
+2026-12-03 01:15:00,792 [WARNING] parser: RSS Петербургский дневник (https://spbdnevnik.ru/rss/) вернул 404
+2026-12-03 01:15:00,852 [WARNING] parser: RSS Новая Бурятия (Улан-Удэ) (https://newbur.ru/rss/) вернул 403
+2026-12-03 01:15:00,856 [WARNING] parser: RSS Gorod48 (Липецк) (https://gorod48.ru/rss/) вернул 403
+2026-12-03 01:15:01,520 [WARNING] parser: RSS Калужские новости (kp40) (https://kp40.ru/rss/) вернул 404
+2026-12-03 01:15:03,057 [WARNING] parser: RSS Область45 (Курган) (https://oblast45.ru/rss/) вернул 404
+2026-12-03 01:15:09,714 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:15:09,714 [WARNING] aiogram.dispatcher: Sleep for 4.943231 seconds and try again... (tryings = 22, bot id = 9180860298)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Весьма (Магадан) (https://vesma.today/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Азия-Плюс (Таджикистан) (https://asiaplustj.info/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Сахалин.Инфо (https://sakhalin.info/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Херсонское информационное агентство (https://herson-news.ru/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Известия Мордовии (https://izvmor.ru/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Informburo (Казахстан) (https://informburo.kz/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Газета.uz (Узбекистан) (https://www.gazeta.uz/rss/)
+2026-12-03 01:15:11,326 [WARNING] parser: Таймаут RSS: Point.md (Молдова) (https://point.md/rss/)
+2026-12-03 01:15:11,342 [INFO] parser: Загружено 537 новостей из RSS
+2026-12-03 01:15:11,867 [INFO] __main__: Проверка дубликатов в Telegram-каналах для 10 новостей...
+2026-12-03 01:15:26,767 [INFO] aiogram.dispatcher: Connection established (tryings = 23, bot id = 9180860298)
+2026-12-03 01:15:36,781 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:15:36,782 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 01:15:50,573 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:15:50,573 [WARNING] aiogram.dispatcher: Sleep for 1.303509 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 01:16:04,439 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:16:04,441 [WARNING] aiogram.dispatcher: Sleep for 1.634668 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 01:16:18,264 [INFO] aiogram.dispatcher: Connection established (tryings = 3, bot id = 9180860298)
+2026-12-03 01:16:28,261 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:16:28,261 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 01:16:41,803 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:16:41,809 [WARNING] aiogram.dispatcher: Sleep for 1.232047 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 01:16:55,685 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:16:55,688 [WARNING] aiogram.dispatcher: Sleep for 1.632337 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 01:17:09,552 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:17:09,557 [WARNING] aiogram.dispatcher: Sleep for 2.226268 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 01:17:25,583 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:17:25,583 [WARNING] aiogram.dispatcher: Sleep for 2.779942 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 01:17:40,598 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:17:40,598 [WARNING] aiogram.dispatcher: Sleep for 3.477941 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 01:17:43,069 [INFO] __main__: Отправлено редактору 13 новостей
+2026-12-03 01:17:43,072 [INFO] database: Очистка БД: удалены записи старше 7 дней
+2026-12-03 01:17:52,534 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:17:52,534 [WARNING] aiogram.dispatcher: Sleep for 4.482044 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 01:18:10,104 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:18:10,104 [WARNING] aiogram.dispatcher: Sleep for 4.871620 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 01:18:27,246 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:18:27,246 [WARNING] aiogram.dispatcher: Sleep for 4.966875 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 01:18:45,395 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:18:45,395 [WARNING] aiogram.dispatcher: Sleep for 4.987438 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 01:19:01,933 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:19:01,933 [WARNING] aiogram.dispatcher: Sleep for 4.943200 seconds and try again... (tryings = 10, bot id = 9180860298)
+2026-12-03 01:19:19,900 [INFO] aiogram.dispatcher: Connection established (tryings = 11, bot id = 9180860298)
+2026-12-03 01:19:29,896 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:19:29,896 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 01:19:43,138 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:19:43,138 [WARNING] aiogram.dispatcher: Sleep for 1.394231 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 01:19:59,649 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:19:59,649 [WARNING] aiogram.dispatcher: Sleep for 1.839827 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 01:20:13,632 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:20:13,632 [WARNING] aiogram.dispatcher: Sleep for 2.376397 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 01:20:28,582 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:20:28,582 [WARNING] aiogram.dispatcher: Sleep for 2.986267 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 01:20:45,108 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:20:45,108 [WARNING] aiogram.dispatcher: Sleep for 3.796216 seconds and try again... (tryings = 5, bot id = 9180860298)
+2026-12-03 01:21:02,058 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:21:02,058 [WARNING] aiogram.dispatcher: Sleep for 4.889052 seconds and try again... (tryings = 6, bot id = 9180860298)
+2026-12-03 01:21:19,709 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:21:19,709 [WARNING] aiogram.dispatcher: Sleep for 5.039469 seconds and try again... (tryings = 7, bot id = 9180860298)
+2026-12-03 01:21:37,322 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:21:37,322 [WARNING] aiogram.dispatcher: Sleep for 5.005022 seconds and try again... (tryings = 8, bot id = 9180860298)
+2026-12-03 01:21:54,821 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:21:54,821 [WARNING] aiogram.dispatcher: Sleep for 5.205571 seconds and try again... (tryings = 9, bot id = 9180860298)
+2026-12-03 01:22:12,707 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:22:12,707 [WARNING] aiogram.dispatcher: Sleep for 5.183550 seconds and try again... (tryings = 10, bot id = 9180860298)
+2026-12-03 01:22:37,564 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:22:37,564 [WARNING] aiogram.dispatcher: Sleep for 4.921845 seconds and try again... (tryings = 11, bot id = 9180860298)
+2026-12-03 01:22:55,472 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:22:55,472 [WARNING] aiogram.dispatcher: Sleep for 4.942339 seconds and try again... (tryings = 12, bot id = 9180860298)
+2026-12-03 01:23:12,921 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:23:12,921 [WARNING] aiogram.dispatcher: Sleep for 4.884101 seconds and try again... (tryings = 13, bot id = 9180860298)
+2026-12-03 01:23:30,884 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:23:30,884 [WARNING] aiogram.dispatcher: Sleep for 4.988504 seconds and try again... (tryings = 14, bot id = 9180860298)
+2026-12-03 01:23:47,689 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:23:47,692 [WARNING] aiogram.dispatcher: Sleep for 4.971181 seconds and try again... (tryings = 15, bot id = 9180860298)
+2026-12-03 01:24:06,089 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:24:06,090 [WARNING] aiogram.dispatcher: Sleep for 4.880455 seconds and try again... (tryings = 16, bot id = 9180860298)
+2026-12-03 01:24:24,236 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:24:24,236 [WARNING] aiogram.dispatcher: Sleep for 5.152502 seconds and try again... (tryings = 17, bot id = 9180860298)
+2026-12-03 01:24:42,394 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:24:42,394 [WARNING] aiogram.dispatcher: Sleep for 5.023057 seconds and try again... (tryings = 18, bot id = 9180860298)
+2026-12-03 01:24:59,294 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:24:59,294 [WARNING] aiogram.dispatcher: Sleep for 4.881507 seconds and try again... (tryings = 19, bot id = 9180860298)
+2026-12-03 01:25:16,782 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:25:16,782 [WARNING] aiogram.dispatcher: Sleep for 5.116787 seconds and try again... (tryings = 20, bot id = 9180860298)
+2026-12-03 01:25:34,044 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:25:34,044 [WARNING] aiogram.dispatcher: Sleep for 4.975427 seconds and try again... (tryings = 21, bot id = 9180860298)
+2026-12-03 01:25:51,640 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:25:51,640 [WARNING] aiogram.dispatcher: Sleep for 4.913178 seconds and try again... (tryings = 22, bot id = 9180860298)
+2026-12-03 01:26:08,711 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:26:08,711 [WARNING] aiogram.dispatcher: Sleep for 4.960904 seconds and try again... (tryings = 23, bot id = 9180860298)
+2026-12-03 01:26:26,825 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:26:26,839 [WARNING] aiogram.dispatcher: Sleep for 4.963453 seconds and try again... (tryings = 24, bot id = 9180860298)
+2026-12-03 01:26:44,081 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:26:44,081 [WARNING] aiogram.dispatcher: Sleep for 4.988271 seconds and try again... (tryings = 25, bot id = 9180860298)
+2026-12-03 01:27:01,460 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:27:01,476 [WARNING] aiogram.dispatcher: Sleep for 5.090882 seconds and try again... (tryings = 26, bot id = 9180860298)
+2026-12-03 01:27:19,902 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:27:19,902 [WARNING] aiogram.dispatcher: Sleep for 4.953654 seconds and try again... (tryings = 27, bot id = 9180860298)
+2026-12-03 01:27:40,335 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:27:40,335 [WARNING] aiogram.dispatcher: Sleep for 5.039093 seconds and try again... (tryings = 28, bot id = 9180860298)
+2026-12-03 01:27:57,747 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:27:57,750 [WARNING] aiogram.dispatcher: Sleep for 4.952482 seconds and try again... (tryings = 29, bot id = 9180860298)
+2026-12-03 01:28:15,250 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:28:15,250 [WARNING] aiogram.dispatcher: Sleep for 4.981950 seconds and try again... (tryings = 30, bot id = 9180860298)
+2026-12-03 01:28:31,887 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:28:31,887 [WARNING] aiogram.dispatcher: Sleep for 5.055158 seconds and try again... (tryings = 31, bot id = 9180860298)
+2026-12-03 01:28:50,267 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:28:50,278 [WARNING] aiogram.dispatcher: Sleep for 4.866518 seconds and try again... (tryings = 32, bot id = 9180860298)
+2026-12-03 01:29:08,687 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:29:08,687 [WARNING] aiogram.dispatcher: Sleep for 4.971603 seconds and try again... (tryings = 33, bot id = 9180860298)
+2026-12-03 01:29:25,856 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:29:25,857 [WARNING] aiogram.dispatcher: Sleep for 4.924108 seconds and try again... (tryings = 34, bot id = 9180860298)
+2026-12-03 01:29:43,449 [INFO] aiogram.dispatcher: Connection established (tryings = 35, bot id = 9180860298)
+2026-12-03 01:29:53,451 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:29:53,455 [WARNING] aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9180860298)
+2026-12-03 01:30:08,118 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:30:08,119 [WARNING] aiogram.dispatcher: Sleep for 1.333109 seconds and try again... (tryings = 1, bot id = 9180860298)
+2026-12-03 01:30:22,965 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:30:22,965 [WARNING] aiogram.dispatcher: Sleep for 1.668328 seconds and try again... (tryings = 2, bot id = 9180860298)
+2026-12-03 01:30:36,815 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:30:36,816 [WARNING] aiogram.dispatcher: Sleep for 2.304234 seconds and try again... (tryings = 3, bot id = 9180860298)
+2026-12-03 01:30:53,037 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:30:53,037 [WARNING] aiogram.dispatcher: Sleep for 2.975880 seconds and try again... (tryings = 4, bot id = 9180860298)
+2026-12-03 01:31:08,627 [ERROR] aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-03 01:31:08,627 [WARNING] aiogram.dispatcher: Sleep for 3.777240 seconds and try again... (tryings = 5, bot id = 9180860298)
